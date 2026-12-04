@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "createdAt": "2026-12-01T19:09:00.339900Z",
-  "runAt": "2026-12-01T06:00:00Z",
-  "forecastSha256": "529620d1d4cef61801849f18d4942a0b3420bf600f5912ea8c2cda3708ace001",
-  "forecastBytes": 202903,
+  "createdAt": "2026-12-04T09:40:15.002154Z",
+  "runAt": "2026-12-04T00:00:00Z",
+  "forecastSha256": "1f410f18bbf6f5cfbdde4dc4389a110e147dc480e6a26e11637f8c9d0d28a23f",
+  "forecastBytes": 201785,
   "decoder": {
     "ecCodes": "2.50.0",
     "pythonPackage": "2.50.0"
@@ -11,11 +11,11 @@
   "sources": [
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-3h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-3h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41359,
-      "sha256": "3b8fa346da4a0390cb90481fede04ddff6e76ab0401453c42f2dfcf64ab07a3c",
-      "retrievedAt": "2026-12-01T19:07:31.904353Z"
+      "bytes": 41347,
+      "sha256": "40bb10aa1ac7cc7a596c72ce8cebc3b9183a176e8507f0977e261e3d3b42dff7",
+      "retrievedAt": "2026-12-04T09:38:54.456685Z"
     },
     {
       "kind": "grib",
@@ -23,8 +23,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -32,8 +32,8 @@
         "levtype": "sfc",
         "step": "3",
         "param": "tp",
-        "_offset": 19658927,
-        "_length": 320691
+        "_offset": 12800117,
+        "_length": 319741
       },
       "metadata": {
         "edition": 2,
@@ -41,10 +41,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 900,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 300,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -74,11 +74,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-3h-oper-fc.grib2",
-      "rangeStart": 19658927,
-      "bytes": 320691,
-      "sha256": "9ca1b0f5a8473847191ea86daa7d7ddf012b1e9637225383e4dd317dc0132c65",
-      "retrievedAt": "2026-12-01T19:07:33.369310Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-3h-oper-fc.grib2",
+      "rangeStart": 12800117,
+      "bytes": 319741,
+      "sha256": "128b256d439c59c06a00caea584beeb9df2694ac4337f079431cdc66425698b6",
+      "retrievedAt": "2026-12-04T09:38:55.530923Z"
     },
     {
       "kind": "grib",
@@ -86,8 +86,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -95,8 +95,8 @@
         "step": "3",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 24183681,
-        "_length": 732702
+        "_offset": 18832839,
+        "_length": 737397
       },
       "metadata": {
         "edition": 2,
@@ -104,10 +104,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 900,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 300,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 3,
@@ -137,11 +137,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-3h-oper-fc.grib2",
-      "rangeStart": 24183681,
-      "bytes": 732702,
-      "sha256": "ccc9d0c3c5b1a3302d7f335f6d4895f4e68e24090ead60a7dca3b60988956047",
-      "retrievedAt": "2026-12-01T19:07:35.150067Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-3h-oper-fc.grib2",
+      "rangeStart": 18832839,
+      "bytes": 737397,
+      "sha256": "28d26eee45b4a377c15344b6c5b15ebc6990c0bf957046cbb9718652d85dfb00",
+      "retrievedAt": "2026-12-04T09:38:56.692337Z"
     },
     {
       "kind": "grib",
@@ -149,8 +149,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -158,8 +158,8 @@
         "step": "3",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 26473483,
-        "_length": 724917
+        "_offset": 20963282,
+        "_length": 730943
       },
       "metadata": {
         "edition": 2,
@@ -167,10 +167,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 900,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 300,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 3,
@@ -200,19 +200,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-3h-oper-fc.grib2",
-      "rangeStart": 26473483,
-      "bytes": 724917,
-      "sha256": "3012f49f0cfe3e89a5429ad788f9c359d8f24239313ec97b431168ae4cd77ce4",
-      "retrievedAt": "2026-12-01T19:07:37.010053Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-3h-oper-fc.grib2",
+      "rangeStart": 20963282,
+      "bytes": 730943,
+      "sha256": "5d5c81d877375c639f96a0915e896d44b2b58578ee09237b462c5cd657760ecd",
+      "retrievedAt": "2026-12-04T09:38:57.920558Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-6h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-6h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41355,
-      "sha256": "2ecc689836dd66e31d269d4bb4c489483e31269585351792b6f71c6d95bc3efa",
-      "retrievedAt": "2026-12-01T19:07:38.031545Z"
+      "bytes": 41349,
+      "sha256": "271be6951cbfb44eeeb27d4ec8552153210de7958e2f671695e3c637eb8a70f7",
+      "retrievedAt": "2026-12-04T09:38:58.565289Z"
     },
     {
       "kind": "grib",
@@ -220,8 +220,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -229,8 +229,8 @@
         "levtype": "sfc",
         "step": "6",
         "param": "tp",
-        "_offset": 17162438,
-        "_length": 311701
+        "_offset": 12662846,
+        "_length": 313695
       },
       "metadata": {
         "edition": 2,
@@ -238,10 +238,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 1200,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 600,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -271,11 +271,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-6h-oper-fc.grib2",
-      "rangeStart": 17162438,
-      "bytes": 311701,
-      "sha256": "6f171cd22a674424f0b20e7a494126206d9a48e3f011976669c2c108f723bae8",
-      "retrievedAt": "2026-12-01T19:07:40.163793Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-6h-oper-fc.grib2",
+      "rangeStart": 12662846,
+      "bytes": 313695,
+      "sha256": "ed7582d9165dee4253948536a37ad36a0c3122225682974e2f96532d1cd79084",
+      "retrievedAt": "2026-12-04T09:38:59.456186Z"
     },
     {
       "kind": "grib",
@@ -283,8 +283,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -292,8 +292,8 @@
         "step": "6",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 21089199,
-        "_length": 733104
+        "_offset": 19264193,
+        "_length": 737566
       },
       "metadata": {
         "edition": 2,
@@ -301,10 +301,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 1200,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 600,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 6,
@@ -334,11 +334,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-6h-oper-fc.grib2",
-      "rangeStart": 21089199,
-      "bytes": 733104,
-      "sha256": "4eb91ce1c0b24a3e153a7085716c8948a1b0a34c625ac74358a05c66f34b32b7",
-      "retrievedAt": "2026-12-01T19:07:41.181662Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-6h-oper-fc.grib2",
+      "rangeStart": 19264193,
+      "bytes": 737566,
+      "sha256": "897e6310c045ccea7b6a97bde33886ade9d49eb404c1b36ab542789c60785afd",
+      "retrievedAt": "2026-12-04T09:39:00.609951Z"
     },
     {
       "kind": "grib",
@@ -346,8 +346,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -355,8 +355,8 @@
         "step": "6",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 22809647,
-        "_length": 723676
+        "_offset": 22357902,
+        "_length": 731426
       },
       "metadata": {
         "edition": 2,
@@ -364,10 +364,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 1200,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 600,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 6,
@@ -397,19 +397,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-6h-oper-fc.grib2",
-      "rangeStart": 22809647,
-      "bytes": 723676,
-      "sha256": "b9f22b898f9495ad9354078986f36d77385fd241a91f5781ea4f28cef18e5294",
-      "retrievedAt": "2026-12-01T19:07:42.223947Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-6h-oper-fc.grib2",
+      "rangeStart": 22357902,
+      "bytes": 731426,
+      "sha256": "7222b6f6641c42806fdf637db3835096b25aa05565b41012a0e6a7962d696ac3",
+      "retrievedAt": "2026-12-04T09:39:01.807753Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-9h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-9h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41357,
-      "sha256": "87ca8fc726e826f0a6f3a3f95e24313fb59268727d86b2c9ecf2cd38937cb0bc",
-      "retrievedAt": "2026-12-01T19:07:42.876103Z"
+      "bytes": 41350,
+      "sha256": "994175a7f5f543b0f62173be86ea2436de214a51ca7d3a663ae6a311c91c5640",
+      "retrievedAt": "2026-12-04T09:39:02.465744Z"
     },
     {
       "kind": "grib",
@@ -417,8 +417,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -426,8 +426,8 @@
         "levtype": "sfc",
         "step": "9",
         "param": "tp",
-        "_offset": 15213010,
-        "_length": 353803
+        "_offset": 15138442,
+        "_length": 280690
       },
       "metadata": {
         "edition": 2,
@@ -435,10 +435,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 1500,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 900,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -451,9 +451,9 @@
         "missingValue": 9999,
         "packingType": "grid_ccsds",
         "bitsPerValue": 12,
-        "binaryScaleFactor": -14,
+        "binaryScaleFactor": -13,
         "decimalScaleFactor": 0,
-        "packingError": 3.0517578125e-05,
+        "packingError": 6.103515625e-05,
         "gridType": "regular_ll",
         "Ni": 1440,
         "Nj": 721,
@@ -468,11 +468,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-9h-oper-fc.grib2",
-      "rangeStart": 15213010,
-      "bytes": 353803,
-      "sha256": "65a0d83180e25c325a638b79888d7dd59e363c0bb9c9d0b7a485265ebea61286",
-      "retrievedAt": "2026-12-01T19:07:43.739477Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-9h-oper-fc.grib2",
+      "rangeStart": 15138442,
+      "bytes": 280690,
+      "sha256": "3fba8356e602447675319f17115a4ccc2af1f7fd07b69fb0f34c0c9530a21b7c",
+      "retrievedAt": "2026-12-04T09:39:03.462371Z"
     },
     {
       "kind": "grib",
@@ -480,8 +480,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -489,8 +489,8 @@
         "step": "9",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 20684679,
-        "_length": 734446
+        "_offset": 22428594,
+        "_length": 739014
       },
       "metadata": {
         "edition": 2,
@@ -498,10 +498,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 1500,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 900,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 9,
@@ -531,11 +531,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-9h-oper-fc.grib2",
-      "rangeStart": 20684679,
-      "bytes": 734446,
-      "sha256": "2e8308e2213b3ace4adfd371d6d5e022534f92d2604cec15935869c769c0894e",
-      "retrievedAt": "2026-12-01T19:07:44.951999Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-9h-oper-fc.grib2",
+      "rangeStart": 22428594,
+      "bytes": 739014,
+      "sha256": "8b61517ed6cf186a0755c2171fcbb2e35330a905c2806563aed4e89ca301d456",
+      "retrievedAt": "2026-12-04T09:39:04.666812Z"
     },
     {
       "kind": "grib",
@@ -543,8 +543,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -552,8 +552,8 @@
         "step": "9",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 21739852,
-        "_length": 725304
+        "_offset": 23488359,
+        "_length": 731730
       },
       "metadata": {
         "edition": 2,
@@ -561,10 +561,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 1500,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 900,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 9,
@@ -594,19 +594,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-9h-oper-fc.grib2",
-      "rangeStart": 21739852,
-      "bytes": 725304,
-      "sha256": "bba4aa9507dd0c4baf71034d32e8aa13a488763758731862f34df8adaaf74d0a",
-      "retrievedAt": "2026-12-01T19:07:45.938995Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-9h-oper-fc.grib2",
+      "rangeStart": 23488359,
+      "bytes": 731730,
+      "sha256": "a905c9db64f5654a7ed86eb21a7c59f973549e1ee5b77497b3a700a2729f8721",
+      "retrievedAt": "2026-12-04T09:39:05.696593Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-12h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-12h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41551,
-      "sha256": "bd5bdfa7c2d3caf231c28288b6a9b11d38c6d8949e8665cf43fc35dd79b95828",
-      "retrievedAt": "2026-12-01T19:07:46.549262Z"
+      "bytes": 41540,
+      "sha256": "3a1c4c4275c53f598f1d81f7faacbfc9fecae35e6b2b836ec439e4c169768a65",
+      "retrievedAt": "2026-12-04T09:39:06.333134Z"
     },
     {
       "kind": "grib",
@@ -614,8 +614,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -623,8 +623,8 @@
         "levtype": "sfc",
         "step": "12",
         "param": "tp",
-        "_offset": 14240075,
-        "_length": 386221
+        "_offset": 16868913,
+        "_length": 310420
       },
       "metadata": {
         "edition": 2,
@@ -632,10 +632,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 1800,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 1200,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -648,9 +648,9 @@
         "missingValue": 9999,
         "packingType": "grid_ccsds",
         "bitsPerValue": 12,
-        "binaryScaleFactor": -14,
+        "binaryScaleFactor": -13,
         "decimalScaleFactor": 0,
-        "packingError": 3.0517578125e-05,
+        "packingError": 6.103515625e-05,
         "gridType": "regular_ll",
         "Ni": 1440,
         "Nj": 721,
@@ -665,11 +665,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-12h-oper-fc.grib2",
-      "rangeStart": 14240075,
-      "bytes": 386221,
-      "sha256": "8e69d178f12718d0bf910bcbe8ab6f2e327cbf0d7e8963ddf9a8b6bfaf5f621f",
-      "retrievedAt": "2026-12-01T19:07:48.130324Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-12h-oper-fc.grib2",
+      "rangeStart": 16868913,
+      "bytes": 310420,
+      "sha256": "f2dcedf4496c87cffbfbedf658dfb210c9ef12b071cc0a26358aa9230aa3e40b",
+      "retrievedAt": "2026-12-04T09:39:08.196695Z"
     },
     {
       "kind": "grib",
@@ -677,8 +677,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -686,8 +686,8 @@
         "step": "12",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 21043356,
-        "_length": 735705
+        "_offset": 21632473,
+        "_length": 738565
       },
       "metadata": {
         "edition": 2,
@@ -695,10 +695,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 1800,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 1200,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 12,
@@ -728,11 +728,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-12h-oper-fc.grib2",
-      "rangeStart": 21043356,
-      "bytes": 735705,
-      "sha256": "5cc28f26f001ed7228654cf7c5f94190247a3ffa1d3480837f7f5c01815bf057",
-      "retrievedAt": "2026-12-01T19:07:49.192671Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-12h-oper-fc.grib2",
+      "rangeStart": 21632473,
+      "bytes": 738565,
+      "sha256": "5f14eaae3d23018526f99ea47bd14722a696566619802eb5cffcb28400de313f",
+      "retrievedAt": "2026-12-04T09:39:09.400884Z"
     },
     {
       "kind": "grib",
@@ -740,8 +740,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -749,8 +749,8 @@
         "step": "12",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 22615455,
-        "_length": 726931
+        "_offset": 24377703,
+        "_length": 731380
       },
       "metadata": {
         "edition": 2,
@@ -758,10 +758,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 1800,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 1200,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 12,
@@ -791,19 +791,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-12h-oper-fc.grib2",
-      "rangeStart": 22615455,
-      "bytes": 726931,
-      "sha256": "eada792e98d358043966df21b46d2b575d980fda62146625d6537fddebcf4a21",
-      "retrievedAt": "2026-12-01T19:07:50.220806Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-12h-oper-fc.grib2",
+      "rangeStart": 24377703,
+      "bytes": 731380,
+      "sha256": "0d76bc584151a89ffefcc26e361ba5d0459cce025e7f895f43f4809c3b3e65ea",
+      "retrievedAt": "2026-12-04T09:39:10.464764Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-15h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-15h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41552,
-      "sha256": "18a293c71265872161a077608fecd86d719486f7b3aee1c44ee0928ed6276665",
-      "retrievedAt": "2026-12-01T19:07:50.871716Z"
+      "bytes": 41537,
+      "sha256": "b95a106cbd4ad872f2989eaa4612c458f4a2548a9552458abad626fd0bd2a0e2",
+      "retrievedAt": "2026-12-04T09:39:11.288857Z"
     },
     {
       "kind": "grib",
@@ -811,8 +811,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -820,8 +820,8 @@
         "levtype": "sfc",
         "step": "15",
         "param": "tp",
-        "_offset": 19166358,
-        "_length": 411856
+        "_offset": 14571380,
+        "_length": 335553
       },
       "metadata": {
         "edition": 2,
@@ -829,10 +829,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 2100,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 1500,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -845,9 +845,9 @@
         "missingValue": 9999,
         "packingType": "grid_ccsds",
         "bitsPerValue": 12,
-        "binaryScaleFactor": -14,
+        "binaryScaleFactor": -13,
         "decimalScaleFactor": 0,
-        "packingError": 3.0517578125e-05,
+        "packingError": 6.103515625e-05,
         "gridType": "regular_ll",
         "Ni": 1440,
         "Nj": 721,
@@ -862,11 +862,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-15h-oper-fc.grib2",
-      "rangeStart": 19166358,
-      "bytes": 411856,
-      "sha256": "49c699d3ba64fa8ea93238273d17cca9bad0c8707c3e7c99d6038eb00806230d",
-      "retrievedAt": "2026-12-01T19:07:51.858114Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-15h-oper-fc.grib2",
+      "rangeStart": 14571380,
+      "bytes": 335553,
+      "sha256": "2865eed2bce284714cdfb324da089e926f8576902d68f6dd477e09326b0bedae",
+      "retrievedAt": "2026-12-04T09:39:12.236530Z"
     },
     {
       "kind": "grib",
@@ -874,8 +874,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -883,8 +883,8 @@
         "step": "15",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 22514634,
-        "_length": 734319
+        "_offset": 21671361,
+        "_length": 739564
       },
       "metadata": {
         "edition": 2,
@@ -892,10 +892,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 2100,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 1500,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 15,
@@ -925,11 +925,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-15h-oper-fc.grib2",
-      "rangeStart": 22514634,
-      "bytes": 734319,
-      "sha256": "a08e4c4b624810efc28c37047f5f8f70e6beaf01f0cb55da608f0cf367580138",
-      "retrievedAt": "2026-12-01T19:07:53.428133Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-15h-oper-fc.grib2",
+      "rangeStart": 21671361,
+      "bytes": 739564,
+      "sha256": "17362928cd8749d24433928a7a2347939985cd83356b2011229cea6578a4a3ea",
+      "retrievedAt": "2026-12-04T09:39:13.449725Z"
     },
     {
       "kind": "grib",
@@ -937,8 +937,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -946,8 +946,8 @@
         "step": "15",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 24714114,
-        "_length": 725743
+        "_offset": 22410925,
+        "_length": 733069
       },
       "metadata": {
         "edition": 2,
@@ -955,10 +955,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261201,
-        "validityTime": 2100,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 1500,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 15,
@@ -988,19 +988,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-15h-oper-fc.grib2",
-      "rangeStart": 24714114,
-      "bytes": 725743,
-      "sha256": "aa0401211620bfd65682a27a8ed67b021c5e2de974f6197bbf9246a3b573e8fa",
-      "retrievedAt": "2026-12-01T19:07:54.453008Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-15h-oper-fc.grib2",
+      "rangeStart": 22410925,
+      "bytes": 733069,
+      "sha256": "1818fed17307e7c9b7a9ce2a31a7fbefb28270f39828c7321bc57768e6c4c5ec",
+      "retrievedAt": "2026-12-04T09:39:14.617756Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-18h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-18h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41545,
-      "sha256": "3c9ca52dc0e8a664d2496f8f4ebc0a3ef989ddf4a9049eabc79cc4f016482433",
-      "retrievedAt": "2026-12-01T19:07:56.137397Z"
+      "bytes": 41540,
+      "sha256": "c6886fc5704c02dc6a118563830c74d8b84f6070d1e454e9fb34af5b60eb7607",
+      "retrievedAt": "2026-12-04T09:39:16.347109Z"
     },
     {
       "kind": "grib",
@@ -1008,8 +1008,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1017,8 +1017,8 @@
         "levtype": "sfc",
         "step": "18",
         "param": "tp",
-        "_offset": 16046182,
-        "_length": 432871
+        "_offset": 14219690,
+        "_length": 356789
       },
       "metadata": {
         "edition": 2,
@@ -1026,10 +1026,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 0,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 1800,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -1042,9 +1042,9 @@
         "missingValue": 9999,
         "packingType": "grid_ccsds",
         "bitsPerValue": 12,
-        "binaryScaleFactor": -14,
+        "binaryScaleFactor": -13,
         "decimalScaleFactor": 0,
-        "packingError": 3.0517578125e-05,
+        "packingError": 6.103515625e-05,
         "gridType": "regular_ll",
         "Ni": 1440,
         "Nj": 721,
@@ -1059,11 +1059,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-18h-oper-fc.grib2",
-      "rangeStart": 16046182,
-      "bytes": 432871,
-      "sha256": "e736ce9397406c62cfd6a87c4cc6d1ec1c992eef180fdfb69dd99b2bc68ce043",
-      "retrievedAt": "2026-12-01T19:07:57.606009Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-18h-oper-fc.grib2",
+      "rangeStart": 14219690,
+      "bytes": 356789,
+      "sha256": "cd070fdbe7f5757b272d16167c581294a799c83dc615c502eb837ff9183ea60f",
+      "retrievedAt": "2026-12-04T09:39:17.213985Z"
     },
     {
       "kind": "grib",
@@ -1071,8 +1071,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1080,8 +1080,8 @@
         "step": "18",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 19311801,
-        "_length": 732606
+        "_offset": 18651106,
+        "_length": 740963
       },
       "metadata": {
         "edition": 2,
@@ -1089,10 +1089,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 0,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 1800,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 18,
@@ -1122,11 +1122,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-18h-oper-fc.grib2",
-      "rangeStart": 19311801,
-      "bytes": 732606,
-      "sha256": "10cf9b30b16051b7de1db8dfa3ea890773e9ac6e2c5c47794120b885b6c7d5a1",
-      "retrievedAt": "2026-12-01T19:07:59.338710Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-18h-oper-fc.grib2",
+      "rangeStart": 18651106,
+      "bytes": 740963,
+      "sha256": "a603c3a3011488d022a8d385b299cdc5db6e1d6a4b6b8632137426317b65f943",
+      "retrievedAt": "2026-12-04T09:39:18.223121Z"
     },
     {
       "kind": "grib",
@@ -1134,8 +1134,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1143,8 +1143,8 @@
         "step": "18",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 23406270,
-        "_length": 724421
+        "_offset": 19392069,
+        "_length": 734722
       },
       "metadata": {
         "edition": 2,
@@ -1152,10 +1152,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 0,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 1800,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 18,
@@ -1185,19 +1185,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-18h-oper-fc.grib2",
-      "rangeStart": 23406270,
-      "bytes": 724421,
-      "sha256": "249fb96f3357ca3117a7f41423257b860e45176253f6f96dc1e6d3e116eb916a",
-      "retrievedAt": "2026-12-01T19:08:01.102316Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-18h-oper-fc.grib2",
+      "rangeStart": 19392069,
+      "bytes": 734722,
+      "sha256": "962db1df8cdd8f4bc738f7fb7671b7669a189397bb76d06b38f79337f911b62d",
+      "retrievedAt": "2026-12-04T09:39:19.259827Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-21h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-21h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41552,
-      "sha256": "d26582f43a9eef4c4117ffec559f372113b6b96617bfc78447b6433a0a3cecfc",
-      "retrievedAt": "2026-12-01T19:08:02.709835Z"
+      "bytes": 41544,
+      "sha256": "bc36f9e5ebd932dadd9e6107b7f3b08c6de65f4ad854cf2c8ecf03ceb58b0201",
+      "retrievedAt": "2026-12-04T09:39:20.017485Z"
     },
     {
       "kind": "grib",
@@ -1205,8 +1205,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1214,8 +1214,8 @@
         "levtype": "sfc",
         "step": "21",
         "param": "tp",
-        "_offset": 20736146,
-        "_length": 362940
+        "_offset": 14625443,
+        "_length": 374451
       },
       "metadata": {
         "edition": 2,
@@ -1223,10 +1223,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 300,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 2100,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -1256,11 +1256,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-21h-oper-fc.grib2",
-      "rangeStart": 20736146,
-      "bytes": 362940,
-      "sha256": "d8f73fac977d916d46f4dc11d04e11622582512a60693450a298219bc68e9708",
-      "retrievedAt": "2026-12-01T19:08:03.641394Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-21h-oper-fc.grib2",
+      "rangeStart": 14625443,
+      "bytes": 374451,
+      "sha256": "e7e3bbdfe65600b54fe7a8a99fc57c7d677d00e1bc4f704f7253045b75a479dd",
+      "retrievedAt": "2026-12-04T09:39:20.917480Z"
     },
     {
       "kind": "grib",
@@ -1268,8 +1268,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1277,8 +1277,8 @@
         "step": "21",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 26165435,
-        "_length": 732025
+        "_offset": 23159854,
+        "_length": 739669
       },
       "metadata": {
         "edition": 2,
@@ -1286,10 +1286,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 300,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 2100,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 21,
@@ -1319,11 +1319,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-21h-oper-fc.grib2",
-      "rangeStart": 26165435,
-      "bytes": 732025,
-      "sha256": "2c695399c1c5f3c239feb0986e0fd90243e39e72515c295d79643223de3db8c3",
-      "retrievedAt": "2026-12-01T19:08:05.256036Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-21h-oper-fc.grib2",
+      "rangeStart": 23159854,
+      "bytes": 739669,
+      "sha256": "26dfe4fe435421bf0a6b9458b63ac23fdcb34b178984f54f67dd1f340e13c17e",
+      "retrievedAt": "2026-12-04T09:39:21.966181Z"
     },
     {
       "kind": "grib",
@@ -1331,8 +1331,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1340,8 +1340,8 @@
         "step": "21",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 26897460,
-        "_length": 724731
+        "_offset": 23899523,
+        "_length": 733065
       },
       "metadata": {
         "edition": 2,
@@ -1349,10 +1349,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 300,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261204,
+        "validityTime": 2100,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 21,
@@ -1382,19 +1382,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-21h-oper-fc.grib2",
-      "rangeStart": 26897460,
-      "bytes": 724731,
-      "sha256": "9dad1310eac663e37d21c06cb64f2c5d57934b199c6acc49d1d6b573dbe088a0",
-      "retrievedAt": "2026-12-01T19:08:07.218594Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-21h-oper-fc.grib2",
+      "rangeStart": 23899523,
+      "bytes": 733065,
+      "sha256": "0a1161096e2d0383808b269938a9a21fb045ee9892909484791570d07c9261a6",
+      "retrievedAt": "2026-12-04T09:39:23.263888Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-24h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-24h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41550,
-      "sha256": "cccba8e84baff62c610a25d5cae96ed4f497d3255204a488cff1f9b4ba8edeeb",
-      "retrievedAt": "2026-12-01T19:08:07.820621Z"
+      "bytes": 41541,
+      "sha256": "a28e77be2be85cd9a9c1abc253bd82855980406067ab0ea74a52a1d27805fba2",
+      "retrievedAt": "2026-12-04T09:39:23.916794Z"
     },
     {
       "kind": "grib",
@@ -1402,8 +1402,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1411,8 +1411,8 @@
         "levtype": "sfc",
         "step": "24",
         "param": "tp",
-        "_offset": 15056690,
-        "_length": 379061
+        "_offset": 14858331,
+        "_length": 389464
       },
       "metadata": {
         "edition": 2,
@@ -1420,10 +1420,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 600,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 0,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -1453,11 +1453,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-24h-oper-fc.grib2",
-      "rangeStart": 15056690,
-      "bytes": 379061,
-      "sha256": "753dcd6af614cb5222d1d7293c0f9b60ff07df2eb6f94dd4589d9e7f8ad47c33",
-      "retrievedAt": "2026-12-01T19:08:09.803829Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-24h-oper-fc.grib2",
+      "rangeStart": 14858331,
+      "bytes": 389464,
+      "sha256": "f5622f0c50fba07ee909acd62bf2962c796621721fefb9a72d7a0cd3c200b7c2",
+      "retrievedAt": "2026-12-04T09:39:24.971273Z"
     },
     {
       "kind": "grib",
@@ -1465,8 +1465,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1474,8 +1474,8 @@
         "step": "24",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 19474859,
-        "_length": 733520
+        "_offset": 20692389,
+        "_length": 737619
       },
       "metadata": {
         "edition": 2,
@@ -1483,10 +1483,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 600,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 0,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 24,
@@ -1516,11 +1516,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-24h-oper-fc.grib2",
-      "rangeStart": 19474859,
-      "bytes": 733520,
-      "sha256": "590f08d7673b135fbb2ca3c8bf05d79d15e1885254054dadaf8fa2840c4efd0d",
-      "retrievedAt": "2026-12-01T19:08:10.866121Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-24h-oper-fc.grib2",
+      "rangeStart": 20692389,
+      "bytes": 737619,
+      "sha256": "279cefabfdb0ca7af786b66d776f23bd213fb11e790926d90aba523ae2fb392a",
+      "retrievedAt": "2026-12-04T09:39:25.974704Z"
     },
     {
       "kind": "grib",
@@ -1528,8 +1528,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1537,8 +1537,8 @@
         "step": "24",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 21581411,
-        "_length": 726390
+        "_offset": 22076960,
+        "_length": 731327
       },
       "metadata": {
         "edition": 2,
@@ -1546,10 +1546,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 600,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 0,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 24,
@@ -1579,19 +1579,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-24h-oper-fc.grib2",
-      "rangeStart": 21581411,
-      "bytes": 726390,
-      "sha256": "582f8b9c7db36139c1a16dc7cf5d9f9148ca22e321b979bd62832f304a2a1208",
-      "retrievedAt": "2026-12-01T19:08:11.856525Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-24h-oper-fc.grib2",
+      "rangeStart": 22076960,
+      "bytes": 731327,
+      "sha256": "6e72a05940ee13f8c35fcd76f69b5b2316b7265a2060ed93507fac910b758302",
+      "retrievedAt": "2026-12-04T09:39:27.042146Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-27h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-27h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41548,
-      "sha256": "0988daae5853b2e0b7cafe37d0613a33187f46ea11850581f4b260ef1827d414",
-      "retrievedAt": "2026-12-01T19:08:12.474524Z"
+      "bytes": 41538,
+      "sha256": "80086361a40417769bf271d008de4b5b3b703c298afce7bdfacb33c6d6ddfbf1",
+      "retrievedAt": "2026-12-04T09:39:27.682725Z"
     },
     {
       "kind": "grib",
@@ -1599,8 +1599,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1608,8 +1608,8 @@
         "levtype": "sfc",
         "step": "27",
         "param": "tp",
-        "_offset": 18514318,
-        "_length": 393822
+        "_offset": 13515852,
+        "_length": 403783
       },
       "metadata": {
         "edition": 2,
@@ -1617,10 +1617,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 900,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 300,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -1650,11 +1650,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-27h-oper-fc.grib2",
-      "rangeStart": 18514318,
-      "bytes": 393822,
-      "sha256": "c33c831fd22de9f7f44c6efc53200acc898c1594f65234a1105c39bbf38bae74",
-      "retrievedAt": "2026-12-01T19:08:13.353688Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-27h-oper-fc.grib2",
+      "rangeStart": 13515852,
+      "bytes": 403783,
+      "sha256": "aa018f88afc45f77af74173718c90b937242f9601b4caa37e7ea4da73e384ac2",
+      "retrievedAt": "2026-12-04T09:39:28.704125Z"
     },
     {
       "kind": "grib",
@@ -1662,8 +1662,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1671,8 +1671,8 @@
         "step": "27",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 22222301,
-        "_length": 734418
+        "_offset": 18452664,
+        "_length": 738143
       },
       "metadata": {
         "edition": 2,
@@ -1680,10 +1680,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 900,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 300,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 27,
@@ -1713,11 +1713,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-27h-oper-fc.grib2",
-      "rangeStart": 22222301,
-      "bytes": 734418,
-      "sha256": "ef444639e331786605001776b91322cdd56172f74e404f37a71f477028a34fe3",
-      "retrievedAt": "2026-12-01T19:08:14.354500Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-27h-oper-fc.grib2",
+      "rangeStart": 18452664,
+      "bytes": 738143,
+      "sha256": "716d8e5eeed131230c1fb8d39dee19d2cb9e8f611a9e11a50442e29d4388af32",
+      "retrievedAt": "2026-12-04T09:39:29.890291Z"
     },
     {
       "kind": "grib",
@@ -1725,8 +1725,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1734,8 +1734,8 @@
         "step": "27",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 24812856,
-        "_length": 726666
+        "_offset": 20546203,
+        "_length": 730282
       },
       "metadata": {
         "edition": 2,
@@ -1743,10 +1743,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 900,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 300,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 27,
@@ -1776,19 +1776,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-27h-oper-fc.grib2",
-      "rangeStart": 24812856,
-      "bytes": 726666,
-      "sha256": "4f585f0af6986d2c1897b405a8a93c771bd705bc0d421770bd1e8e95cf335ec8",
-      "retrievedAt": "2026-12-01T19:08:15.321218Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-27h-oper-fc.grib2",
+      "rangeStart": 20546203,
+      "bytes": 730282,
+      "sha256": "5566acd074d36e96ea53181bb69f8b27925493e72e1da9d5ab6487218b1d499e",
+      "retrievedAt": "2026-12-04T09:39:31.253800Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-30h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-30h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41548,
-      "sha256": "d6c8f95c8473a0e5309b4f8f7e0e9e0e25583752434e2d457f46ad98d2d83faa",
-      "retrievedAt": "2026-12-01T19:08:15.904254Z"
+      "bytes": 41543,
+      "sha256": "cf78611a449123f872ec26b89b7998b83b393122d2cd4440c3578df2ff5adf28",
+      "retrievedAt": "2026-12-04T09:39:31.895414Z"
     },
     {
       "kind": "grib",
@@ -1796,8 +1796,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1805,8 +1805,8 @@
         "levtype": "sfc",
         "step": "30",
         "param": "tp",
-        "_offset": 15334533,
-        "_length": 407782
+        "_offset": 16433309,
+        "_length": 417165
       },
       "metadata": {
         "edition": 2,
@@ -1814,10 +1814,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 1200,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 600,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -1847,11 +1847,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-30h-oper-fc.grib2",
-      "rangeStart": 15334533,
-      "bytes": 407782,
-      "sha256": "e7e54d77de0f9dc7ed30e501448aad915fb598ea187d6f7fa05a7efa03ba4bd5",
-      "retrievedAt": "2026-12-01T19:08:16.776919Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-30h-oper-fc.grib2",
+      "rangeStart": 16433309,
+      "bytes": 417165,
+      "sha256": "60b17d2d047759c250b0a982e1844f63b125ab1c8d0b67ad489b0ffd84ed9867",
+      "retrievedAt": "2026-12-04T09:39:32.928757Z"
     },
     {
       "kind": "grib",
@@ -1859,8 +1859,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1868,8 +1868,8 @@
         "step": "30",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 20787881,
-        "_length": 733571
+        "_offset": 20784381,
+        "_length": 739607
       },
       "metadata": {
         "edition": 2,
@@ -1877,10 +1877,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 1200,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 600,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 30,
@@ -1910,11 +1910,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-30h-oper-fc.grib2",
-      "rangeStart": 20787881,
-      "bytes": 733571,
-      "sha256": "0a5cacd0d0cf82c0b665d432a9bb7748bd6bbf51c7fe45789d358b2cf91996b1",
-      "retrievedAt": "2026-12-01T19:08:18.170126Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-30h-oper-fc.grib2",
+      "rangeStart": 20784381,
+      "bytes": 739607,
+      "sha256": "b8bbd1e0088eda77206ce43d96d1b096d2d880f8ac835d5fa82afc66ed7f52a0",
+      "retrievedAt": "2026-12-04T09:39:34.178294Z"
     },
     {
       "kind": "grib",
@@ -1922,8 +1922,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -1931,8 +1931,8 @@
         "step": "30",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 23440939,
-        "_length": 726501
+        "_offset": 23168143,
+        "_length": 731069
       },
       "metadata": {
         "edition": 2,
@@ -1940,10 +1940,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 1200,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 600,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 30,
@@ -1973,19 +1973,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-30h-oper-fc.grib2",
-      "rangeStart": 23440939,
-      "bytes": 726501,
-      "sha256": "ffc1002927725fd9a46fd095a22a8fe2ac4708b81208bb7a58adc74d67f6eb3e",
-      "retrievedAt": "2026-12-01T19:08:19.241609Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-30h-oper-fc.grib2",
+      "rangeStart": 23168143,
+      "bytes": 731069,
+      "sha256": "8c56953bdf07bcaddff47451efc12f3f234506902f12bd2177690bfcd4f1c781",
+      "retrievedAt": "2026-12-04T09:39:35.173386Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-33h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-33h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41548,
-      "sha256": "427b8087501d53e3c1f7a0b6a0edbfbb6288104692f0d1f52a21ae0951fa2f2f",
-      "retrievedAt": "2026-12-01T19:08:19.888844Z"
+      "bytes": 41544,
+      "sha256": "3594546c03bd731208980144e5e969f8681f940131f1127ec8792139d7c460ca",
+      "retrievedAt": "2026-12-04T09:39:35.789952Z"
     },
     {
       "kind": "grib",
@@ -1993,8 +1993,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -2002,8 +2002,8 @@
         "levtype": "sfc",
         "step": "33",
         "param": "tp",
-        "_offset": 15401036,
-        "_length": 421272
+        "_offset": 14221831,
+        "_length": 429790
       },
       "metadata": {
         "edition": 2,
@@ -2011,10 +2011,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 1500,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 900,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -2044,11 +2044,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-33h-oper-fc.grib2",
-      "rangeStart": 15401036,
-      "bytes": 421272,
-      "sha256": "2da4d16ec03892144b5337761093a4506bfea71363f9afb5e0e8fadaa3edfe98",
-      "retrievedAt": "2026-12-01T19:08:20.774072Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-33h-oper-fc.grib2",
+      "rangeStart": 14221831,
+      "bytes": 429790,
+      "sha256": "a323949fa37f04769e8104978e68ec5c62d5d8c3e12db65c020232978ad731b4",
+      "retrievedAt": "2026-12-04T09:39:36.672802Z"
     },
     {
       "kind": "grib",
@@ -2056,8 +2056,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -2065,8 +2065,8 @@
         "step": "33",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 20127974,
-        "_length": 735942
+        "_offset": 20194922,
+        "_length": 740757
       },
       "metadata": {
         "edition": 2,
@@ -2074,10 +2074,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 1500,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 900,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 33,
@@ -2107,11 +2107,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-33h-oper-fc.grib2",
-      "rangeStart": 20127974,
-      "bytes": 735942,
-      "sha256": "512b12ac7774f7042debb42f035649802cd2ea178546b1a89d4d3a0ad5d4ed66",
-      "retrievedAt": "2026-12-01T19:08:22.994867Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-33h-oper-fc.grib2",
+      "rangeStart": 20194922,
+      "bytes": 740757,
+      "sha256": "a4bde6acc672aca71f2377df6ab656c9be8329ce806f6537a7dd1443d4ee65a6",
+      "retrievedAt": "2026-12-04T09:39:37.697339Z"
     },
     {
       "kind": "grib",
@@ -2119,8 +2119,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -2128,8 +2128,8 @@
         "step": "33",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 22557372,
-        "_length": 727872
+        "_offset": 22258526,
+        "_length": 731662
       },
       "metadata": {
         "edition": 2,
@@ -2137,10 +2137,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 1500,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 900,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 33,
@@ -2170,19 +2170,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-33h-oper-fc.grib2",
-      "rangeStart": 22557372,
-      "bytes": 727872,
-      "sha256": "587323d0bd4f157f83e480bab28a3d9c19c4a358f40ac98d4d842fa7df264a78",
-      "retrievedAt": "2026-12-01T19:08:24.209079Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-33h-oper-fc.grib2",
+      "rangeStart": 22258526,
+      "bytes": 731662,
+      "sha256": "571c128cac1f865198906469c07c47e3f975c6136b54a1c585651d175879d8c0",
+      "retrievedAt": "2026-12-04T09:39:38.737485Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-36h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-36h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41548,
-      "sha256": "d5d4389fcf3bbd5aa8dad5f6a587cbce38a8bcc2ceede74bb699cfc2275d636d",
-      "retrievedAt": "2026-12-01T19:08:24.840343Z"
+      "bytes": 41546,
+      "sha256": "b967523bc294e66cac01193922fe668877b7461394f6bfb74848ca9621b1cac4",
+      "retrievedAt": "2026-12-04T09:39:39.347149Z"
     },
     {
       "kind": "grib",
@@ -2190,8 +2190,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -2199,8 +2199,8 @@
         "levtype": "sfc",
         "step": "36",
         "param": "tp",
-        "_offset": 15409037,
-        "_length": 433337
+        "_offset": 17923943,
+        "_length": 442089
       },
       "metadata": {
         "edition": 2,
@@ -2208,10 +2208,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 1800,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 1200,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -2241,11 +2241,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-36h-oper-fc.grib2",
-      "rangeStart": 15409037,
-      "bytes": 433337,
-      "sha256": "f8cdbc3bd6178974c9adb6671ffe3d0c07296bbe846c83db1abde43874193a39",
-      "retrievedAt": "2026-12-01T19:08:25.767778Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-36h-oper-fc.grib2",
+      "rangeStart": 17923943,
+      "bytes": 442089,
+      "sha256": "ad2ef227945b8fbedbb35301f103a81196309a88423e0461d68d2150751cef1e",
+      "retrievedAt": "2026-12-04T09:39:40.385844Z"
     },
     {
       "kind": "grib",
@@ -2253,8 +2253,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -2262,8 +2262,8 @@
         "step": "36",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 21546494,
-        "_length": 737352
+        "_offset": 22985482,
+        "_length": 740562
       },
       "metadata": {
         "edition": 2,
@@ -2271,10 +2271,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 1800,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 1200,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 36,
@@ -2304,11 +2304,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-36h-oper-fc.grib2",
-      "rangeStart": 21546494,
-      "bytes": 737352,
-      "sha256": "00d296f3862730918f03b225e7bd374b0a000d716ea71321c0db69e5396db9bf",
-      "retrievedAt": "2026-12-01T19:08:26.965222Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-36h-oper-fc.grib2",
+      "rangeStart": 22985482,
+      "bytes": 740562,
+      "sha256": "d42600ee60990b63df36e54ee55987059042427efd303f61dc3509b0058fac2a",
+      "retrievedAt": "2026-12-04T09:39:41.485819Z"
     },
     {
       "kind": "grib",
@@ -2316,8 +2316,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -2325,8 +2325,8 @@
         "step": "36",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 22283846,
-        "_length": 729953
+        "_offset": 24027759,
+        "_length": 732932
       },
       "metadata": {
         "edition": 2,
@@ -2334,10 +2334,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 1800,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 1200,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 36,
@@ -2367,234 +2367,37 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-36h-oper-fc.grib2",
-      "rangeStart": 22283846,
-      "bytes": 729953,
-      "sha256": "693e5b0b7702419c2c95ab89d83a7872e709440418b1909088be72b939236e24",
-      "retrievedAt": "2026-12-01T19:08:27.962005Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-36h-oper-fc.grib2",
+      "rangeStart": 24027759,
+      "bytes": 732932,
+      "sha256": "30a59aa1ec3146b66640bec73461f3c719e21fa9c99eaa27916453d3ca8a3e7f",
+      "retrievedAt": "2026-12-04T09:39:42.695558Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-39h-oper-fc.index",
-      "rangeStart": null,
-      "bytes": 41549,
-      "sha256": "bc829fbfb74bedd4f063bf672fd1afae822e2e00d354c1f24ad197a1409a8a21",
-      "retrievedAt": "2026-12-01T19:08:28.732574Z"
-    },
-    {
-      "kind": "grib",
-      "step": 39,
-      "parameter": "tp",
-      "indexRow": {
-        "domain": "g",
-        "date": "20261201",
-        "time": "0600",
-        "expver": "0001",
-        "class": "od",
-        "type": "fc",
-        "stream": "oper",
-        "levtype": "sfc",
-        "step": "39",
-        "param": "tp",
-        "_offset": 16539217,
-        "_length": 443891
-      },
-      "metadata": {
-        "edition": 2,
-        "centre": "ecmf",
-        "shortName": "tp",
-        "paramId": 228,
-        "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 2100,
-        "stepType": "accum",
-        "stepUnits": 1,
-        "startStep": 0,
-        "endStep": 39,
-        "typeOfLevel": "surface",
-        "level": 0,
-        "uvRelativeToGrid": 0,
-        "bitmapPresent": 0,
-        "numberOfMissing": 0,
-        "missingValue": 9999,
-        "packingType": "grid_ccsds",
-        "bitsPerValue": 12,
-        "binaryScaleFactor": -13,
-        "decimalScaleFactor": 0,
-        "packingError": 6.103515625e-05,
-        "gridType": "regular_ll",
-        "Ni": 1440,
-        "Nj": 721,
-        "iDirectionIncrementInDegrees": 0.25,
-        "jDirectionIncrementInDegrees": 0.25,
-        "latitudeOfFirstGridPointInDegrees": 90.0,
-        "longitudeOfFirstGridPointInDegrees": 180.0,
-        "latitudeOfLastGridPointInDegrees": -90.0,
-        "longitudeOfLastGridPointInDegrees": 179.75,
-        "iScansNegatively": 0,
-        "jScansPositively": 0,
-        "jPointsAreConsecutive": 0,
-        "alternativeRowScanning": 0
-      },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-39h-oper-fc.grib2",
-      "rangeStart": 16539217,
-      "bytes": 443891,
-      "sha256": "9734a9ebe7b9f54d3688a70312333ed6072e674a97aafa607e3d0b4515e70b21",
-      "retrievedAt": "2026-12-01T19:08:29.665510Z"
-    },
-    {
-      "kind": "grib",
-      "step": 39,
-      "parameter": "10u",
-      "indexRow": {
-        "domain": "g",
-        "date": "20261201",
-        "time": "0600",
-        "expver": "0001",
-        "class": "od",
-        "type": "fc",
-        "stream": "oper",
-        "step": "39",
-        "levtype": "sfc",
-        "param": "10u",
-        "_offset": 22000237,
-        "_length": 735387
-      },
-      "metadata": {
-        "edition": 2,
-        "centre": "ecmf",
-        "shortName": "10u",
-        "paramId": 165,
-        "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 2100,
-        "stepType": "instant",
-        "stepUnits": 1,
-        "startStep": 39,
-        "endStep": 39,
-        "typeOfLevel": "heightAboveGround",
-        "level": 10,
-        "uvRelativeToGrid": 0,
-        "bitmapPresent": 0,
-        "numberOfMissing": 0,
-        "missingValue": 9999,
-        "packingType": "grid_ccsds",
-        "bitsPerValue": 11,
-        "binaryScaleFactor": -5,
-        "decimalScaleFactor": 0,
-        "packingError": 0.015625953674316406,
-        "gridType": "regular_ll",
-        "Ni": 1440,
-        "Nj": 721,
-        "iDirectionIncrementInDegrees": 0.25,
-        "jDirectionIncrementInDegrees": 0.25,
-        "latitudeOfFirstGridPointInDegrees": 90.0,
-        "longitudeOfFirstGridPointInDegrees": 180.0,
-        "latitudeOfLastGridPointInDegrees": -90.0,
-        "longitudeOfLastGridPointInDegrees": 179.75,
-        "iScansNegatively": 0,
-        "jScansPositively": 0,
-        "jPointsAreConsecutive": 0,
-        "alternativeRowScanning": 0
-      },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-39h-oper-fc.grib2",
-      "rangeStart": 22000237,
-      "bytes": 735387,
-      "sha256": "1c4cfb8e44f1f2aa74b8fead8c043ef1721e890c5993a0d164511a58f575aced",
-      "retrievedAt": "2026-12-01T19:08:30.650288Z"
-    },
-    {
-      "kind": "grib",
-      "step": 39,
-      "parameter": "10v",
-      "indexRow": {
-        "domain": "g",
-        "date": "20261201",
-        "time": "0600",
-        "expver": "0001",
-        "class": "od",
-        "type": "fc",
-        "stream": "oper",
-        "step": "39",
-        "levtype": "sfc",
-        "param": "10v",
-        "_offset": 23804733,
-        "_length": 729159
-      },
-      "metadata": {
-        "edition": 2,
-        "centre": "ecmf",
-        "shortName": "10v",
-        "paramId": 166,
-        "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261202,
-        "validityTime": 2100,
-        "stepType": "instant",
-        "stepUnits": 1,
-        "startStep": 39,
-        "endStep": 39,
-        "typeOfLevel": "heightAboveGround",
-        "level": 10,
-        "uvRelativeToGrid": 0,
-        "bitmapPresent": 0,
-        "numberOfMissing": 0,
-        "missingValue": 9999,
-        "packingType": "grid_ccsds",
-        "bitsPerValue": 11,
-        "binaryScaleFactor": -5,
-        "decimalScaleFactor": 0,
-        "packingError": 0.015625953674316406,
-        "gridType": "regular_ll",
-        "Ni": 1440,
-        "Nj": 721,
-        "iDirectionIncrementInDegrees": 0.25,
-        "jDirectionIncrementInDegrees": 0.25,
-        "latitudeOfFirstGridPointInDegrees": 90.0,
-        "longitudeOfFirstGridPointInDegrees": 180.0,
-        "latitudeOfLastGridPointInDegrees": -90.0,
-        "longitudeOfLastGridPointInDegrees": 179.75,
-        "iScansNegatively": 0,
-        "jScansPositively": 0,
-        "jPointsAreConsecutive": 0,
-        "alternativeRowScanning": 0
-      },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-39h-oper-fc.grib2",
-      "rangeStart": 23804733,
-      "bytes": 729159,
-      "sha256": "3754428f0b4876dfa86a4d49db9efcdbc8fb9b6ddcca5794ed43917ac6e2a59e",
-      "retrievedAt": "2026-12-01T19:08:31.734586Z"
-    },
-    {
-      "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-42h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-39h-oper-fc.index",
       "rangeStart": null,
       "bytes": 41545,
-      "sha256": "3790bf868e7c4d8812b5790aa6256130aa35ba7e08520bc3e9497703fc7883b8",
-      "retrievedAt": "2026-12-01T19:08:32.377507Z"
+      "sha256": "fe81c94579b2e42b1519141a3ab12ea37965683ee082aef66fead036dfc47905",
+      "retrievedAt": "2026-12-04T09:39:43.336687Z"
     },
     {
       "kind": "grib",
-      "step": 42,
+      "step": 39,
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
         "stream": "oper",
         "levtype": "sfc",
-        "step": "42",
+        "step": "39",
         "param": "tp",
-        "_offset": 15845891,
-        "_length": 453476
+        "_offset": 15205680,
+        "_length": 453465
       },
       "metadata": {
         "edition": 2,
@@ -2602,10 +2405,207 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 0,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 1500,
+        "stepType": "accum",
+        "stepUnits": 1,
+        "startStep": 0,
+        "endStep": 39,
+        "typeOfLevel": "surface",
+        "level": 0,
+        "uvRelativeToGrid": 0,
+        "bitmapPresent": 0,
+        "numberOfMissing": 0,
+        "missingValue": 9999,
+        "packingType": "grid_ccsds",
+        "bitsPerValue": 12,
+        "binaryScaleFactor": -13,
+        "decimalScaleFactor": 0,
+        "packingError": 6.103515625e-05,
+        "gridType": "regular_ll",
+        "Ni": 1440,
+        "Nj": 721,
+        "iDirectionIncrementInDegrees": 0.25,
+        "jDirectionIncrementInDegrees": 0.25,
+        "latitudeOfFirstGridPointInDegrees": 90.0,
+        "longitudeOfFirstGridPointInDegrees": 180.0,
+        "latitudeOfLastGridPointInDegrees": -90.0,
+        "longitudeOfLastGridPointInDegrees": 179.75,
+        "iScansNegatively": 0,
+        "jScansPositively": 0,
+        "jPointsAreConsecutive": 0,
+        "alternativeRowScanning": 0
+      },
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-39h-oper-fc.grib2",
+      "rangeStart": 15205680,
+      "bytes": 453465,
+      "sha256": "95b2baf670749831431d4a096f7c26beb77238c6bfb1ea30532d487b353d9efa",
+      "retrievedAt": "2026-12-04T09:39:44.397774Z"
+    },
+    {
+      "kind": "grib",
+      "step": 39,
+      "parameter": "10u",
+      "indexRow": {
+        "domain": "g",
+        "date": "20261204",
+        "time": "0000",
+        "expver": "0001",
+        "class": "od",
+        "type": "fc",
+        "stream": "oper",
+        "step": "39",
+        "levtype": "sfc",
+        "param": "10u",
+        "_offset": 21085648,
+        "_length": 742344
+      },
+      "metadata": {
+        "edition": 2,
+        "centre": "ecmf",
+        "shortName": "10u",
+        "paramId": 165,
+        "units": "m s**-1",
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 1500,
+        "stepType": "instant",
+        "stepUnits": 1,
+        "startStep": 39,
+        "endStep": 39,
+        "typeOfLevel": "heightAboveGround",
+        "level": 10,
+        "uvRelativeToGrid": 0,
+        "bitmapPresent": 0,
+        "numberOfMissing": 0,
+        "missingValue": 9999,
+        "packingType": "grid_ccsds",
+        "bitsPerValue": 11,
+        "binaryScaleFactor": -5,
+        "decimalScaleFactor": 0,
+        "packingError": 0.015625953674316406,
+        "gridType": "regular_ll",
+        "Ni": 1440,
+        "Nj": 721,
+        "iDirectionIncrementInDegrees": 0.25,
+        "jDirectionIncrementInDegrees": 0.25,
+        "latitudeOfFirstGridPointInDegrees": 90.0,
+        "longitudeOfFirstGridPointInDegrees": 180.0,
+        "latitudeOfLastGridPointInDegrees": -90.0,
+        "longitudeOfLastGridPointInDegrees": 179.75,
+        "iScansNegatively": 0,
+        "jScansPositively": 0,
+        "jPointsAreConsecutive": 0,
+        "alternativeRowScanning": 0
+      },
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-39h-oper-fc.grib2",
+      "rangeStart": 21085648,
+      "bytes": 742344,
+      "sha256": "3a0af4b66f86fe1b1dd941c46a374d044215f52f39f38a3bd081ed15afa1556f",
+      "retrievedAt": "2026-12-04T09:39:45.465003Z"
+    },
+    {
+      "kind": "grib",
+      "step": 39,
+      "parameter": "10v",
+      "indexRow": {
+        "domain": "g",
+        "date": "20261204",
+        "time": "0000",
+        "expver": "0001",
+        "class": "od",
+        "type": "fc",
+        "stream": "oper",
+        "step": "39",
+        "levtype": "sfc",
+        "param": "10v",
+        "_offset": 23418262,
+        "_length": 734083
+      },
+      "metadata": {
+        "edition": 2,
+        "centre": "ecmf",
+        "shortName": "10v",
+        "paramId": 166,
+        "units": "m s**-1",
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 1500,
+        "stepType": "instant",
+        "stepUnits": 1,
+        "startStep": 39,
+        "endStep": 39,
+        "typeOfLevel": "heightAboveGround",
+        "level": 10,
+        "uvRelativeToGrid": 0,
+        "bitmapPresent": 0,
+        "numberOfMissing": 0,
+        "missingValue": 9999,
+        "packingType": "grid_ccsds",
+        "bitsPerValue": 11,
+        "binaryScaleFactor": -5,
+        "decimalScaleFactor": 0,
+        "packingError": 0.015625953674316406,
+        "gridType": "regular_ll",
+        "Ni": 1440,
+        "Nj": 721,
+        "iDirectionIncrementInDegrees": 0.25,
+        "jDirectionIncrementInDegrees": 0.25,
+        "latitudeOfFirstGridPointInDegrees": 90.0,
+        "longitudeOfFirstGridPointInDegrees": 180.0,
+        "latitudeOfLastGridPointInDegrees": -90.0,
+        "longitudeOfLastGridPointInDegrees": 179.75,
+        "iScansNegatively": 0,
+        "jScansPositively": 0,
+        "jPointsAreConsecutive": 0,
+        "alternativeRowScanning": 0
+      },
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-39h-oper-fc.grib2",
+      "rangeStart": 23418262,
+      "bytes": 734083,
+      "sha256": "d1b2cc5f2dd1cd8b2ca0dbb2cf435cf85ae6a44049fcc83a238fe7cdf5bd74cc",
+      "retrievedAt": "2026-12-04T09:39:46.448273Z"
+    },
+    {
+      "kind": "index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-42h-oper-fc.index",
+      "rangeStart": null,
+      "bytes": 41547,
+      "sha256": "d93b81045cddf7f46bd493c209a3e25fb998b7b1d3d55d5f277b1d8554c833a7",
+      "retrievedAt": "2026-12-04T09:39:47.089970Z"
+    },
+    {
+      "kind": "grib",
+      "step": 42,
+      "parameter": "tp",
+      "indexRow": {
+        "domain": "g",
+        "date": "20261204",
+        "time": "0000",
+        "expver": "0001",
+        "class": "od",
+        "type": "fc",
+        "stream": "oper",
+        "levtype": "sfc",
+        "step": "42",
+        "param": "tp",
+        "_offset": 18855749,
+        "_length": 464239
+      },
+      "metadata": {
+        "edition": 2,
+        "centre": "ecmf",
+        "shortName": "tp",
+        "paramId": 228,
+        "units": "m",
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 1800,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -2635,11 +2635,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-42h-oper-fc.grib2",
-      "rangeStart": 15845891,
-      "bytes": 453476,
-      "sha256": "2ec8dcc6f10f329db0952d50f9e9a3057b3cf16f0047d11aa207a7b47c8b644c",
-      "retrievedAt": "2026-12-01T19:08:33.348124Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-42h-oper-fc.grib2",
+      "rangeStart": 18855749,
+      "bytes": 464239,
+      "sha256": "4986e5cb9b50ccfefd1f4e3f48b2cd7e727de15b569da92e4068293ad62d6680",
+      "retrievedAt": "2026-12-04T09:39:48.098404Z"
     },
     {
       "kind": "grib",
@@ -2647,8 +2647,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -2656,8 +2656,8 @@
         "step": "42",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 21093639,
-        "_length": 734169
+        "_offset": 22059098,
+        "_length": 742862
       },
       "metadata": {
         "edition": 2,
@@ -2665,10 +2665,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 0,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 1800,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 42,
@@ -2698,11 +2698,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-42h-oper-fc.grib2",
-      "rangeStart": 21093639,
-      "bytes": 734169,
-      "sha256": "6348339716469bc0b32c7083d3dd1ea3fdc34fe49051821f82a14a0c73e0ddb4",
-      "retrievedAt": "2026-12-01T19:08:34.368864Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-42h-oper-fc.grib2",
+      "rangeStart": 22059098,
+      "bytes": 742862,
+      "sha256": "e04206bac7d5c64ad71a5296dd759e9315cb795bf7a689718f35216858c780e1",
+      "retrievedAt": "2026-12-04T09:39:49.150803Z"
     },
     {
       "kind": "grib",
@@ -2710,8 +2710,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -2719,8 +2719,8 @@
         "step": "42",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 22990637,
-        "_length": 727823
+        "_offset": 24732144,
+        "_length": 734887
       },
       "metadata": {
         "edition": 2,
@@ -2728,10 +2728,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 0,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 1800,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 42,
@@ -2761,19 +2761,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-42h-oper-fc.grib2",
-      "rangeStart": 22990637,
-      "bytes": 727823,
-      "sha256": "935af48dd8dcf55b010edeb8c38ba90da086fb4a2f187d6cd72c968efecdb2d7",
-      "retrievedAt": "2026-12-01T19:08:35.326699Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-42h-oper-fc.grib2",
+      "rangeStart": 24732144,
+      "bytes": 734887,
+      "sha256": "ceb49a727b281a21b1c43f252bd336cb46b8d592f079aac458cb245ad9bea497",
+      "retrievedAt": "2026-12-04T09:39:50.200749Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-45h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-45h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41547,
-      "sha256": "371f22f88769f4ad05ddf74b43498aa0880aae0bfe772f28752dfb795318af49",
-      "retrievedAt": "2026-12-01T19:08:35.970006Z"
+      "bytes": 41540,
+      "sha256": "e301cc7efd6fd118b740fea03dd0a0818042f3b5ff420ce58073a923335de73d",
+      "retrievedAt": "2026-12-04T09:39:50.833132Z"
     },
     {
       "kind": "grib",
@@ -2781,8 +2781,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -2790,8 +2790,8 @@
         "levtype": "sfc",
         "step": "45",
         "param": "tp",
-        "_offset": 15466639,
-        "_length": 462854
+        "_offset": 12724978,
+        "_length": 473700
       },
       "metadata": {
         "edition": 2,
@@ -2799,10 +2799,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 300,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 2100,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -2832,11 +2832,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-45h-oper-fc.grib2",
-      "rangeStart": 15466639,
-      "bytes": 462854,
-      "sha256": "91943e9972b4837a455c603c0a55414b162284e671ab3d952ebefc1c563001ff",
-      "retrievedAt": "2026-12-01T19:08:37.098939Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-45h-oper-fc.grib2",
+      "rangeStart": 12724978,
+      "bytes": 473700,
+      "sha256": "6370b2fbc9b1693b0405c40f0c0e12f3e9f05a390fbb984885326413fd548443",
+      "retrievedAt": "2026-12-04T09:39:51.815462Z"
     },
     {
       "kind": "grib",
@@ -2844,8 +2844,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -2853,8 +2853,8 @@
         "step": "45",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 18567754,
-        "_length": 733831
+        "_offset": 19920276,
+        "_length": 740795
       },
       "metadata": {
         "edition": 2,
@@ -2862,10 +2862,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 300,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 2100,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 45,
@@ -2895,11 +2895,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-45h-oper-fc.grib2",
-      "rangeStart": 18567754,
-      "bytes": 733831,
-      "sha256": "c49926c20bb8400e2fba94e5ba420e9cb2112f28420e20fb5737e08bcca7d244",
-      "retrievedAt": "2026-12-01T19:08:38.343143Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-45h-oper-fc.grib2",
+      "rangeStart": 19920276,
+      "bytes": 740795,
+      "sha256": "0a0ea894eb060eef4f575bfb929dbe71b8ee5300ee5558133cb10f7b22e612eb",
+      "retrievedAt": "2026-12-04T09:39:52.881498Z"
     },
     {
       "kind": "grib",
@@ -2907,8 +2907,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -2916,8 +2916,8 @@
         "step": "45",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 21691888,
-        "_length": 728111
+        "_offset": 20981685,
+        "_length": 733064
       },
       "metadata": {
         "edition": 2,
@@ -2925,10 +2925,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 300,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261205,
+        "validityTime": 2100,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 45,
@@ -2958,19 +2958,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-45h-oper-fc.grib2",
-      "rangeStart": 21691888,
-      "bytes": 728111,
-      "sha256": "d6529a991681af2f5f3093952c1bf21c8cac818dd5692e095b9da4583d259c0d",
-      "retrievedAt": "2026-12-01T19:08:39.514035Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-45h-oper-fc.grib2",
+      "rangeStart": 20981685,
+      "bytes": 733064,
+      "sha256": "7fd466cfb59e6bdd95e74f92bae0d1821ad656012aadc05c4db8735dd71e6c82",
+      "retrievedAt": "2026-12-04T09:39:54.083964Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-48h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-48h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41547,
-      "sha256": "667844543cc8a033427d1bc76abf57d2f810209beea0c0fa366a30c62ee81360",
-      "retrievedAt": "2026-12-01T19:08:40.124517Z"
+      "bytes": 41545,
+      "sha256": "3357985d1e2e6d7bf7f27cf76ffc5597803f7ea3d3724fba96ec2ef5e96fe730",
+      "retrievedAt": "2026-12-04T09:39:54.667290Z"
     },
     {
       "kind": "grib",
@@ -2978,8 +2978,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -2987,8 +2987,8 @@
         "levtype": "sfc",
         "step": "48",
         "param": "tp",
-        "_offset": 15992150,
-        "_length": 472297
+        "_offset": 16450413,
+        "_length": 482528
       },
       "metadata": {
         "edition": 2,
@@ -2996,10 +2996,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 600,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 0,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -3029,11 +3029,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-48h-oper-fc.grib2",
-      "rangeStart": 15992150,
-      "bytes": 472297,
-      "sha256": "dbaf4be63e6c10b16f2abffd7868a9031327f7c5c7c23cf6a990c825897cd97f",
-      "retrievedAt": "2026-12-01T19:08:41.089694Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-48h-oper-fc.grib2",
+      "rangeStart": 16450413,
+      "bytes": 482528,
+      "sha256": "bc9c941b0acaf9418af5f1024a728019e38443d9e38e3ee7b654845fe998edad",
+      "retrievedAt": "2026-12-04T09:39:55.808164Z"
     },
     {
       "kind": "grib",
@@ -3041,8 +3041,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -3050,8 +3050,8 @@
         "step": "48",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 20885296,
-        "_length": 734852
+        "_offset": 23215888,
+        "_length": 738619
       },
       "metadata": {
         "edition": 2,
@@ -3059,10 +3059,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 600,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 0,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 48,
@@ -3092,11 +3092,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-48h-oper-fc.grib2",
-      "rangeStart": 20885296,
-      "bytes": 734852,
-      "sha256": "6dbec8866557a754cf9095dfd380d800bbf5d04e982ae5615885b61cf7c4dc3d",
-      "retrievedAt": "2026-12-01T19:08:42.088965Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-48h-oper-fc.grib2",
+      "rangeStart": 23215888,
+      "bytes": 738619,
+      "sha256": "a8aa4077f93a1165e29ee4283f9f4f2a6ae56298d1bb2bb5c96f022c500a539f",
+      "retrievedAt": "2026-12-04T09:39:56.914984Z"
     },
     {
       "kind": "grib",
@@ -3104,8 +3104,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -3113,8 +3113,8 @@
         "step": "48",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 21620148,
-        "_length": 728501
+        "_offset": 23954507,
+        "_length": 731056
       },
       "metadata": {
         "edition": 2,
@@ -3122,10 +3122,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 600,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 0,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 48,
@@ -3155,19 +3155,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-48h-oper-fc.grib2",
-      "rangeStart": 21620148,
-      "bytes": 728501,
-      "sha256": "a488dfd27c938772848dd7d761f669489ee6639c3a6349960b4a8b9841df9c1d",
-      "retrievedAt": "2026-12-01T19:08:43.257592Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-48h-oper-fc.grib2",
+      "rangeStart": 23954507,
+      "bytes": 731056,
+      "sha256": "8d1fc20a04348585b62247304df532fdfe41f35be11faaac3cf018b2801e8297",
+      "retrievedAt": "2026-12-04T09:39:58.068321Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-51h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-51h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41550,
-      "sha256": "1f20818ebdabd4a5b7973d12234c00133076eeda1ccb3568fd26c01bf6c47208",
-      "retrievedAt": "2026-12-01T19:08:44.019262Z"
+      "bytes": 41538,
+      "sha256": "98d9e9b68a9022b99b97ef6443e05422947049fae5fd30b6e198806327d93196",
+      "retrievedAt": "2026-12-04T09:39:58.679181Z"
     },
     {
       "kind": "grib",
@@ -3175,8 +3175,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -3184,8 +3184,8 @@
         "levtype": "sfc",
         "step": "51",
         "param": "tp",
-        "_offset": 17297112,
-        "_length": 481445
+        "_offset": 10531201,
+        "_length": 490690
       },
       "metadata": {
         "edition": 2,
@@ -3193,10 +3193,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 900,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 300,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -3226,11 +3226,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-51h-oper-fc.grib2",
-      "rangeStart": 17297112,
-      "bytes": 481445,
-      "sha256": "b6903ee0288c81941f830499424987f0c21ec7ac150bbec816f8478cc3f32474",
-      "retrievedAt": "2026-12-01T19:08:44.962151Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-51h-oper-fc.grib2",
+      "rangeStart": 10531201,
+      "bytes": 490690,
+      "sha256": "3c8edb680d598ebdc06c23ccb293fa00d4c2ed5937e7632197b80cfe5d79113a",
+      "retrievedAt": "2026-12-04T09:39:59.661970Z"
     },
     {
       "kind": "grib",
@@ -3238,8 +3238,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -3247,8 +3247,8 @@
         "step": "51",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 22717230,
-        "_length": 735701
+        "_offset": 18070524,
+        "_length": 738337
       },
       "metadata": {
         "edition": 2,
@@ -3256,10 +3256,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 900,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 300,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 51,
@@ -3289,11 +3289,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-51h-oper-fc.grib2",
-      "rangeStart": 22717230,
-      "bytes": 735701,
-      "sha256": "86369194b5219884d098b626de60442fdf799ebb912afa86e60cb0967eb99a8a",
-      "retrievedAt": "2026-12-01T19:08:47.253910Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-51h-oper-fc.grib2",
+      "rangeStart": 18070524,
+      "bytes": 738337,
+      "sha256": "dbeb48b18acff11e6d00d31cbcdaec48429a6cf59a94df67fd71ff9e86823e28",
+      "retrievedAt": "2026-12-04T09:40:00.690399Z"
     },
     {
       "kind": "grib",
@@ -3301,8 +3301,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -3310,8 +3310,8 @@
         "step": "51",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 23452931,
-        "_length": 727578
+        "_offset": 19154712,
+        "_length": 730627
       },
       "metadata": {
         "edition": 2,
@@ -3319,10 +3319,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 900,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 300,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 51,
@@ -3352,19 +3352,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-51h-oper-fc.grib2",
-      "rangeStart": 23452931,
-      "bytes": 727578,
-      "sha256": "dc38e170c83e8354b2370bf2806cd55c6568c6c49c449f527ef1f5ef7b0f5cb1",
-      "retrievedAt": "2026-12-01T19:08:48.466347Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-51h-oper-fc.grib2",
+      "rangeStart": 19154712,
+      "bytes": 730627,
+      "sha256": "e842c030f024a9cb656941767a22865408724524aedeee6626e3532867deccc9",
+      "retrievedAt": "2026-12-04T09:40:01.968813Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-54h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-54h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41547,
-      "sha256": "2a29b395aea1ae4895615f538710d0bb2190653e15cd1353edea5fd2bb8f134e",
-      "retrievedAt": "2026-12-01T19:08:49.093103Z"
+      "bytes": 41539,
+      "sha256": "9dc3779b34467f0fd5d62fe4a09b49674c084c80b676029ed54231dbc7dc204b",
+      "retrievedAt": "2026-12-04T09:40:02.602660Z"
     },
     {
       "kind": "grib",
@@ -3372,8 +3372,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -3381,8 +3381,8 @@
         "levtype": "sfc",
         "step": "54",
         "param": "tp",
-        "_offset": 17570846,
-        "_length": 490022
+        "_offset": 10388004,
+        "_length": 498992
       },
       "metadata": {
         "edition": 2,
@@ -3390,10 +3390,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 1200,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 600,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -3423,11 +3423,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-54h-oper-fc.grib2",
-      "rangeStart": 17570846,
-      "bytes": 490022,
-      "sha256": "7e450d1ab49f00f38e343fd47f6df05db24da486a76a93920d45adf561f6bbf5",
-      "retrievedAt": "2026-12-01T19:08:50.101098Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-54h-oper-fc.grib2",
+      "rangeStart": 10388004,
+      "bytes": 498992,
+      "sha256": "c1c75ab98b46e76e45183b10ae45068bcfc1819bb0ab488c228c303ab7e19f7e",
+      "retrievedAt": "2026-12-04T09:40:03.701823Z"
     },
     {
       "kind": "grib",
@@ -3435,8 +3435,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -3444,8 +3444,8 @@
         "step": "54",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 21072240,
-        "_length": 735955
+        "_offset": 15311789,
+        "_length": 739097
       },
       "metadata": {
         "edition": 2,
@@ -3453,10 +3453,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 1200,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 600,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 54,
@@ -3471,7 +3471,7 @@
         "bitsPerValue": 11,
         "binaryScaleFactor": -5,
         "decimalScaleFactor": 0,
-        "packingError": 0.015625953674316406,
+        "packingError": 0.015626907348632812,
         "gridType": "regular_ll",
         "Ni": 1440,
         "Nj": 721,
@@ -3486,11 +3486,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-54h-oper-fc.grib2",
-      "rangeStart": 21072240,
-      "bytes": 735955,
-      "sha256": "dea9a38c265eb710f0b7101f8f3fb331aabfd8f778425ed745ae676e0906cdce",
-      "retrievedAt": "2026-12-01T19:08:51.207446Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-54h-oper-fc.grib2",
+      "rangeStart": 15311789,
+      "bytes": 739097,
+      "sha256": "811e76109f79fa6742939d8ad3b32140c9c42b1249b0b58a3f17c8619cb676b6",
+      "retrievedAt": "2026-12-04T09:40:04.722311Z"
     },
     {
       "kind": "grib",
@@ -3498,8 +3498,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -3507,8 +3507,8 @@
         "step": "54",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 23516435,
-        "_length": 727215
+        "_offset": 17390823,
+        "_length": 730500
       },
       "metadata": {
         "edition": 2,
@@ -3516,10 +3516,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 1200,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 600,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 54,
@@ -3549,19 +3549,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-54h-oper-fc.grib2",
-      "rangeStart": 23516435,
-      "bytes": 727215,
-      "sha256": "d63e7da4a856dee5c7e29a39f56eaf4d41aebb39bb927dc4d739de999c7e39d2",
-      "retrievedAt": "2026-12-01T19:08:52.463918Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-54h-oper-fc.grib2",
+      "rangeStart": 17390823,
+      "bytes": 730500,
+      "sha256": "49972ee9dd6c3b3bd5f5b57d225c888e115ca2a3b93e151f191a175f239286a6",
+      "retrievedAt": "2026-12-04T09:40:05.919621Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-57h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-57h-oper-fc.index",
       "rangeStart": null,
       "bytes": 41542,
-      "sha256": "99a5917df259e9994f368887ae988d189732eac89da8ce081f8294df6cd7c118",
-      "retrievedAt": "2026-12-01T19:08:53.076225Z"
+      "sha256": "535a4ed58fcb34a29822962c02e66e807552f3759cac7e5dd14bdaecb8e9d955",
+      "retrievedAt": "2026-12-04T09:40:06.535808Z"
     },
     {
       "kind": "grib",
@@ -3569,8 +3569,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -3578,8 +3578,8 @@
         "levtype": "sfc",
         "step": "57",
         "param": "tp",
-        "_offset": 13363140,
-        "_length": 498573
+        "_offset": 13352316,
+        "_length": 507201
       },
       "metadata": {
         "edition": 2,
@@ -3587,10 +3587,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 1500,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 900,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -3620,11 +3620,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-57h-oper-fc.grib2",
-      "rangeStart": 13363140,
-      "bytes": 498573,
-      "sha256": "7688e5f5a2f56afd4def90a42ddab07c88364fc7c19d2eac2523ac4ee1d6454f",
-      "retrievedAt": "2026-12-01T19:08:54.054369Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-57h-oper-fc.grib2",
+      "rangeStart": 13352316,
+      "bytes": 507201,
+      "sha256": "8f6c1995ce7ad9614dd88ab7c715c66b886f423347118796a6827426ccbb14c3",
+      "retrievedAt": "2026-12-04T09:40:07.498621Z"
     },
     {
       "kind": "grib",
@@ -3632,8 +3632,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -3641,8 +3641,8 @@
         "step": "57",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 21089668,
-        "_length": 739240
+        "_offset": 19761671,
+        "_length": 739932
       },
       "metadata": {
         "edition": 2,
@@ -3650,10 +3650,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 1500,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 900,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 57,
@@ -3683,11 +3683,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-57h-oper-fc.grib2",
-      "rangeStart": 21089668,
-      "bytes": 739240,
-      "sha256": "0c2d18f197142dc188fee48b50166e461a1926140cfe452f9727fb82c9ad5912",
-      "retrievedAt": "2026-12-01T19:08:55.251444Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-57h-oper-fc.grib2",
+      "rangeStart": 19761671,
+      "bytes": 739932,
+      "sha256": "370364c3e2158d7cf07eb1fcf9016deee3e8425ed1846789245b9a99bfa2b067",
+      "retrievedAt": "2026-12-04T09:40:08.570139Z"
     },
     {
       "kind": "grib",
@@ -3695,8 +3695,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -3704,8 +3704,8 @@
         "step": "57",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 22155150,
-        "_length": 730087
+        "_offset": 21797960,
+        "_length": 731110
       },
       "metadata": {
         "edition": 2,
@@ -3713,10 +3713,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 1500,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 900,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 57,
@@ -3746,19 +3746,19 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-57h-oper-fc.grib2",
-      "rangeStart": 22155150,
-      "bytes": 730087,
-      "sha256": "79ad1af24d4ab009efcc0902c01ad3e02474879cc3b6e99c3f70a58cf1e3aaac",
-      "retrievedAt": "2026-12-01T19:08:56.370504Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-57h-oper-fc.grib2",
+      "rangeStart": 21797960,
+      "bytes": 731110,
+      "sha256": "2e21386c8a35492d99291bc64469c33a52ad42caa1f13e208450bf8a29e8f8bc",
+      "retrievedAt": "2026-12-04T09:40:09.603264Z"
     },
     {
       "kind": "index",
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-60h-oper-fc.index",
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-60h-oper-fc.index",
       "rangeStart": null,
-      "bytes": 41545,
-      "sha256": "381375d831a87b7411e5673692a2dd5f9bc7af4b6543ec57c29137db58d5aaef",
-      "retrievedAt": "2026-12-01T19:08:57.003653Z"
+      "bytes": 41546,
+      "sha256": "cb76c20c7f992344d26e8be3fe6864a614e8c4c6a5f025d45a93b21fcf5ffc27",
+      "retrievedAt": "2026-12-04T09:40:10.256382Z"
     },
     {
       "kind": "grib",
@@ -3766,8 +3766,8 @@
       "parameter": "tp",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -3775,8 +3775,8 @@
         "levtype": "sfc",
         "step": "60",
         "param": "tp",
-        "_offset": 15088285,
-        "_length": 506502
+        "_offset": 14055133,
+        "_length": 514840
       },
       "metadata": {
         "edition": 2,
@@ -3784,10 +3784,10 @@
         "shortName": "tp",
         "paramId": 228,
         "units": "m",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 1800,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 1200,
         "stepType": "accum",
         "stepUnits": 1,
         "startStep": 0,
@@ -3817,11 +3817,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-60h-oper-fc.grib2",
-      "rangeStart": 15088285,
-      "bytes": 506502,
-      "sha256": "e7efdb74ba8fa24ee72e748067fcb9fd1696a89de2218846e0dacd96cd904fb2",
-      "retrievedAt": "2026-12-01T19:08:57.988606Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-60h-oper-fc.grib2",
+      "rangeStart": 14055133,
+      "bytes": 514840,
+      "sha256": "081ee46589bfbac9d1a9d321d60e59ab5b151876be3002d369f56d95a6ec75b1",
+      "retrievedAt": "2026-12-04T09:40:12.645874Z"
     },
     {
       "kind": "grib",
@@ -3829,8 +3829,8 @@
       "parameter": "10u",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -3838,8 +3838,8 @@
         "step": "60",
         "levtype": "sfc",
         "param": "10u",
-        "_offset": 19837072,
-        "_length": 741344
+        "_offset": 21718846,
+        "_length": 738920
       },
       "metadata": {
         "edition": 2,
@@ -3847,10 +3847,10 @@
         "shortName": "10u",
         "paramId": 165,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 1800,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 1200,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 60,
@@ -3880,11 +3880,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-60h-oper-fc.grib2",
-      "rangeStart": 19837072,
-      "bytes": 741344,
-      "sha256": "fd8a4c2b62a4910b58aba4f37f713eaef127b3885fdb529de881d2a04e142626",
-      "retrievedAt": "2026-12-01T19:08:59.095452Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-60h-oper-fc.grib2",
+      "rangeStart": 21718846,
+      "bytes": 738920,
+      "sha256": "a2b31ef02fc846c3cb2c5fd778526d2e9c162522c4275a48eec8bce89c309cf3",
+      "retrievedAt": "2026-12-04T09:40:13.825760Z"
     },
     {
       "kind": "grib",
@@ -3892,8 +3892,8 @@
       "parameter": "10v",
       "indexRow": {
         "domain": "g",
-        "date": "20261201",
-        "time": "0600",
+        "date": "20261204",
+        "time": "0000",
         "expver": "0001",
         "class": "od",
         "type": "fc",
@@ -3901,8 +3901,8 @@
         "step": "60",
         "levtype": "sfc",
         "param": "10v",
-        "_offset": 21629603,
-        "_length": 732732
+        "_offset": 22457766,
+        "_length": 730421
       },
       "metadata": {
         "edition": 2,
@@ -3910,10 +3910,10 @@
         "shortName": "10v",
         "paramId": 166,
         "units": "m s**-1",
-        "dataDate": 20261201,
-        "dataTime": 600,
-        "validityDate": 20261203,
-        "validityTime": 1800,
+        "dataDate": 20261204,
+        "dataTime": 0,
+        "validityDate": 20261206,
+        "validityTime": 1200,
         "stepType": "instant",
         "stepUnits": 1,
         "startStep": 60,
@@ -3943,11 +3943,11 @@
         "jPointsAreConsecutive": 0,
         "alternativeRowScanning": 0
       },
-      "url": "https://data.ecmwf.int/forecasts/20261201/06z/ifs/0p25/oper/20261201060000-60h-oper-fc.grib2",
-      "rangeStart": 21629603,
-      "bytes": 732732,
-      "sha256": "5678d80209019f4affeb603c532878304e4171cd11677dcf9e0a3f62ac4f0e7c",
-      "retrievedAt": "2026-12-01T19:09:00.283482Z"
+      "url": "https://data.ecmwf.int/forecasts/20261204/00z/ifs/0p25/oper/20261204000000-60h-oper-fc.grib2",
+      "rangeStart": 22457766,
+      "bytes": 730421,
+      "sha256": "89f50285f84310966800e313c0a3e9b2865efcf560f741d9fa1939cf22e06a8f",
+      "retrievedAt": "2026-12-04T09:40:14.968509Z"
     }
   ],
   "errors": []
