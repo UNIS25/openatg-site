@@ -149,7 +149,7 @@ assert.deepEqual(
   ],
   [windowsExeUrl, windowsMsiUrl, windowsChecksumUrl, macDmgUrl, macChecksumUrl],
 );
-assert.match(storeHtml, /<title>OpenStore — OpenATG<\/title>/);
+assert.match(storeHtml, /<title>OpenStore — OpenGTG<\/title>/);
 assert.match(storeHtml, /<link rel="canonical" href="https:\/\/openatg\.com\/store\/"/);
 assert.match(detailHtml, /<link rel="canonical" href="https:\/\/openatg\.com\/store\/base-32m\/"/);
 assert.match(detailHtml, new RegExp(downloadUrl.replaceAll(".", "\\.")));
@@ -510,7 +510,7 @@ try {
     assert.ok(store.bodyScrollWidth <= viewport.width, `OpenStore body should fit at ${viewport.width}px`);
     assert.deepEqual(store.clipped, []);
     assert.equal(store.headerFits, true);
-    assert.equal(await evaluate("document.title"), "OpenStore — OpenATG");
+    assert.equal(await evaluate("document.title"), "OpenStore — OpenGTG");
     assert.deepEqual(externalRequestsSince(requestStart), []);
     await evaluate("scrollTo({ top: 0, behavior: 'instant' })");
     await screenshot(`openstore-${viewport.suffix}.png`);
