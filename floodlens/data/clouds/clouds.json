@@ -3,8 +3,8 @@
   "kind": "infrared_cloud_imagery",
   "layer": "Himawari_AHI_Band13_Clean_Infrared",
   "provider": "JMA Himawari-9 AHI via NASA GIBS",
-  "capturedAt": "2026-12-20T04:10:00Z",
-  "retrievedAt": "2026-12-20T04:51:36.644431+00:00",
+  "capturedAt": "2026-12-20T10:00:00Z",
+  "retrievedAt": "2026-12-20T10:55:27.239787+00:00",
   "nativeResolutionKm": 2,
   "bbox": [
     79.189453125,
@@ -16,18 +16,18 @@
   "pixelHeight": 274,
   "frames": [
     {
-      "captureAt": "2026-12-20T03:50:00Z",
+      "captureAt": "2026-12-20T09:40:00Z",
       "path": "/floodlens/data/clouds/frame-0.png",
-      "sha256": "871a7f4c1cbb59232de85864346078d054e2080934816449e51fc9e3735697fb",
-      "bytes": 43881,
+      "sha256": "45a6ccbe43b49db7e3af4ea07487be213a58a2791f464bbfe8e7d6bdb3a774f1",
+      "bytes": 32511,
       "landPixelCoverage": 1.0,
       "samples": [
         {
           "publicTestLocation": "Colombo",
           "rgba": [
-            193,
-            193,
-            193,
+            174,
+            174,
+            174,
             255
           ]
         },
@@ -43,45 +43,45 @@
         {
           "publicTestLocation": "Jaffna",
           "rgba": [
-            0,
-            105,
-            172,
+            153,
+            164,
+            183,
             255
           ]
         },
         {
           "publicTestLocation": "Ratnapura",
           "rgba": [
-            0,
-            112,
-            64,
+            168,
+            168,
+            168,
             255
           ]
         }
       ]
     },
     {
-      "captureAt": "2026-12-20T04:00:00Z",
+      "captureAt": "2026-12-20T09:50:00Z",
       "path": "/floodlens/data/clouds/frame-1.png",
-      "sha256": "27f8924480b75ba9ce773ff68b5d4b7f04ddd5011f80bec452ef763b34a20d0f",
-      "bytes": 44011,
+      "sha256": "d902361e5d4983cbfb3300c58ecbd5d4449517711a45449596d9df23a73c1aa7",
+      "bytes": 32016,
       "landPixelCoverage": 1.0,
       "samples": [
         {
           "publicTestLocation": "Colombo",
           "rgba": [
-            191,
-            191,
-            191,
+            181,
+            181,
+            181,
             255
           ]
         },
         {
           "publicTestLocation": "Puttalam",
           "rgba": [
-            183,
-            183,
-            183,
+            188,
+            188,
+            188,
             255
           ]
         },
@@ -89,62 +89,62 @@
           "publicTestLocation": "Jaffna",
           "rgba": [
             0,
-            102,
-            171,
+            69,
+            144,
             255
           ]
         },
         {
           "publicTestLocation": "Ratnapura",
           "rgba": [
-            0,
-            45,
-            104,
+            160,
+            160,
+            160,
             255
           ]
         }
       ]
     },
     {
-      "captureAt": "2026-12-20T04:10:00Z",
+      "captureAt": "2026-12-20T10:00:00Z",
       "path": "/floodlens/data/clouds/frame-2.png",
-      "sha256": "15836feb8671e5e3042cbb4a500d22e821bca07634f52094b67185ec9ad44002",
-      "bytes": 44299,
+      "sha256": "b6fbfc18fa3774462712818ab0003865fd1e069b3872a89fe150f05a6b31249b",
+      "bytes": 31364,
       "landPixelCoverage": 1.0,
       "samples": [
         {
           "publicTestLocation": "Colombo",
           "rgba": [
-            184,
-            184,
-            184,
+            170,
+            170,
+            170,
             255
           ]
         },
         {
           "publicTestLocation": "Puttalam",
           "rgba": [
-            180,
-            180,
-            180,
+            193,
+            193,
+            193,
             255
           ]
         },
         {
           "publicTestLocation": "Jaffna",
           "rgba": [
-            187,
-            187,
-            187,
+            0,
+            62,
+            149,
             255
           ]
         },
         {
           "publicTestLocation": "Ratnapura",
           "rgba": [
-            0,
-            53,
-            98,
+            159,
+            159,
+            159,
             255
           ]
         }
@@ -152,7 +152,7 @@
     }
   ],
   "unavailableFrames": [],
-  "advertisedLatestAt": "2026-12-20T04:10:00+00:00",
+  "advertisedLatestAt": "2026-12-20T10:00:00+00:00",
   "interpretation": "Infrared brightness-temperature colours. Clouds, not rain radar, floodwater, a warning or a forecast. Data are delayed; capture time is not retrieval time.",
   "attribution": "Japan Meteorological Agency Himawari-9 imagery, provided by NASA GIBS / ESDIS. Sri Lanka crop and outline display prepared by OpenATG. No endorsement.",
   "terms": "https://www.jma.go.jp/jma/en/copyright.html",
