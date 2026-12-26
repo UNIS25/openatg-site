@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GTG Cyber Bot | Patch Triage Lab</title>
+<meta name="description" content="Practice defensive patch prioritization with a fictional advisory and six sample servers.">
+<link rel="icon" href="../atg-mark-transparent.png">
+<link rel="stylesheet" href="./lab.css">
+</head>
+<body>
+<header><div><a class="brand" href="../">Open<i>GTG</i> <span aria-hidden="true">/</span> Home</a><span class="badge">Fictional simulation</span></div></header>
+<main><section class="hero"><div><div class="eyebrow">OpenGTG Training / Defensive Operations</div><h1>Patch Triage Lab</h1><p>A vendor advisory just landed. Review six servers, decide which ones need a patch, and put the rollout in a safe order.</p><a class="jump" href="#inventory">Start triage <span aria-hidden="true">↓</span></a></div>
+<figure class="board">
+<figcaption><span>GTG Cyber Bot</span><span class="eyebrow">Exercise 01</span></figcaption>
+<div class="diagram" aria-label="Workflow: read advisory, triage servers, validate rollout">
+<div><span class="step">01</span><strong>Read the advisory</strong><span>Versions &amp; exposure</span></div>
+<div><span class="step">02</span><strong>Triage the servers</strong><span>Priority &amp; target build</span></div>
+<div><span class="step">03</span><strong>Validate the rollout</strong><span>Sequence &amp; service health</span></div>
+</div>
+</figure></section>
+<section class="panel advisory" aria-labelledby="adv"><div class="advisory-meta"><span class="eyebrow">Vendor advisory / VELQ-DEMO-014</span><span class="severity">High severity</span></div><h2 id="adv">Velqora Systems / RelayGate</h2><p>A Remote Admin authorization flaw could allow unauthorized configuration changes. Exposure requires Remote Admin to be enabled. No compromise is assumed in this exercise.</p><div class="rules"><strong>Affected → fixed</strong>4.8.0–4.8.4 → 4.8.5<br>4.9.0–4.9.1 → 4.9.2<br>Ranges are inclusive. Stay on the installed branch.</div><div class="rules"><strong>Temporary mitigation</strong>Disable Remote Admin or restrict it to the management network. Patch affected builds before re-enabling a disabled component.</div></section>
+<noscript><p class="panel">Enable JavaScript to use the interactive exercise. The fictional advisory above is still readable.</p></noscript>
+<form id="lab" class="panel" aria-labelledby="inventory"><div class="toolbar"><h2 id="inventory">Server triage</h2><output id="progress">0 / 6 hosts ready</output></div><p>Choose an action and target build for each host. An affected build can still need an update even if the feature is disabled.</p><div class="list" id="hosts"></div>
+<details><summary>Show priority definitions</summary><p>P1: exposed production, mitigate now and patch within 24 hours after staging. P2: restricted production, patch within 72 hours. P3: disabled feature, schedule before re-enabling. Use staging to validate the rollout first.</p></details>
+<hr>
+<fieldset><legend>Which rollout plan is safest?</legend><label><input type="radio" name="plan" value="a" required> Patch both production gateways together, then validate on staging.</label><label><input type="radio" name="plan" value="b"> Restrict public admin access now, back up configs, validate on staging, then patch the production pair one at a time and verify health after each.</label><label><input type="radio" name="plan" value="c"> Leave public admin access unchanged until the next maintenance window.</label></fieldset>
+<div class="actions"><button class="primary" type="submit">Check my plan</button><button type="reset">Reset exercise</button></div><p id="status" role="status" tabindex="-1"></p></form></main>
+<footer>Training only · All names, versions and advisory details are fictional. Nothing is scanned, patched or sent from this page.</footer>
+<script src="./lab.js" defer></script>
+</body>
+</html>
