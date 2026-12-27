@@ -3,8 +3,8 @@
   "kind": "infrared_cloud_imagery",
   "layer": "Himawari_AHI_Band13_Clean_Infrared",
   "provider": "JMA Himawari-9 AHI via NASA GIBS",
-  "capturedAt": "2026-12-27T19:10:00Z",
-  "retrievedAt": "2026-12-27T19:48:23.802238+00:00",
+  "capturedAt": "2026-12-27T22:40:00Z",
+  "retrievedAt": "2026-12-27T23:47:20.620385+00:00",
   "nativeResolutionKm": 2,
   "bbox": [
     79.189453125,
@@ -16,18 +16,18 @@
   "pixelHeight": 274,
   "frames": [
     {
-      "captureAt": "2026-12-27T18:50:00Z",
+      "captureAt": "2026-12-27T22:20:00Z",
       "path": "/floodlens/data/clouds/frame-0.png",
-      "sha256": "505f999f332d55e2c1270b3b1c29cbdd48146e63997e86b76b1e7da296ea4b48",
-      "bytes": 16515,
+      "sha256": "07e7908c255f2fc96808a602cbfb75660def8113ce9da115748ca12b96a6e5ac",
+      "bytes": 11224,
       "landPixelCoverage": 1.0,
       "samples": [
         {
           "publicTestLocation": "Colombo",
           "rgba": [
-            114,
-            114,
-            114,
+            113,
+            113,
+            113,
             255
           ]
         },
@@ -61,27 +61,27 @@
       ]
     },
     {
-      "captureAt": "2026-12-27T19:00:00Z",
+      "captureAt": "2026-12-27T22:30:00Z",
       "path": "/floodlens/data/clouds/frame-1.png",
-      "sha256": "233e0db28a83d74f5f894c572e2977cfbfb890d745a7d070771aa230dd359f66",
-      "bytes": 16543,
+      "sha256": "5b6266e6e1eca0e037d2004672bc32e60cff970fbbcf3e7c9a6f926170b1334c",
+      "bytes": 11173,
       "landPixelCoverage": 1.0,
       "samples": [
         {
           "publicTestLocation": "Colombo",
           "rgba": [
-            117,
-            117,
-            117,
+            113,
+            113,
+            113,
             255
           ]
         },
         {
           "publicTestLocation": "Puttalam",
           "rgba": [
-            113,
-            113,
-            113,
+            115,
+            115,
+            115,
             255
           ]
         },
@@ -106,27 +106,27 @@
       ]
     },
     {
-      "captureAt": "2026-12-27T19:10:00Z",
+      "captureAt": "2026-12-27T22:40:00Z",
       "path": "/floodlens/data/clouds/frame-2.png",
-      "sha256": "dd08b78d744177e26003d1d38ac904ad66618370cde0ba73a7e74354af3eefb3",
-      "bytes": 16389,
+      "sha256": "4a0061f48ec28c0d2b7ce48cc2de3d14daaeba75a8a198e74c11ca6690cfcbbe",
+      "bytes": 11199,
       "landPixelCoverage": 1.0,
       "samples": [
         {
           "publicTestLocation": "Colombo",
           "rgba": [
-            118,
-            118,
-            118,
+            113,
+            113,
+            113,
             255
           ]
         },
         {
           "publicTestLocation": "Puttalam",
           "rgba": [
-            113,
-            113,
-            113,
+            115,
+            115,
+            115,
             255
           ]
         },
@@ -152,7 +152,7 @@
     }
   ],
   "unavailableFrames": [],
-  "advertisedLatestAt": "2026-12-27T19:10:00+00:00",
+  "advertisedLatestAt": "2026-12-27T22:40:00+00:00",
   "interpretation": "Infrared brightness-temperature colours. Clouds, not rain radar, floodwater, a warning or a forecast. Data are delayed; capture time is not retrieval time.",
   "attribution": "Japan Meteorological Agency Himawari-9 imagery, provided by NASA GIBS / ESDIS. Sri Lanka crop and outline display prepared by OpenATG. No endorsement.",
   "terms": "https://www.jma.go.jp/jma/en/copyright.html",
