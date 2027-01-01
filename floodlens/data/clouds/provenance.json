@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "capabilitiesUrl": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml",
-  "capabilitiesSha256": "40fa89bbfa47b4e0265b41134dd7af5b7c9206cb428d1c2e1853f2467c58497e",
+  "capabilitiesSha256": "43eb94fbb866a68e0dad2707194e4bc7e4a976983e300526b056affcd0d319fc",
   "matrix": {
     "identifier": "2km",
     "zoom": 5,
@@ -21,137 +21,110 @@
   "modifications": "Lossless mosaic and pixel-aligned fixed-country crop. No interpolation, recolouring, hazard interpretation or visitor-location query. Outline overlaid separately in the client.",
   "sources": [
     {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T18:00:00Z/2km/5/8/28.png",
-      "sha256": "3413e33348016aeefb31ea68a3f12ba23c30dcfe5ed33d5fa49aa203fe47fd0f",
-      "bytes": 86024,
-      "retrievedAt": "2026-12-31T18:40:54.901660+00:00",
-      "captureAt": "2026-12-31T18:00:00Z",
+      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T23:10:00Z/2km/5/8/28.png",
+      "sha256": "df6732517f570f9ee0bcab6d0d61654868434cba8969f1414e6a1c07910040f1",
+      "bytes": 78699,
+      "retrievedAt": "2027-01-01T00:24:29.057044+00:00",
+      "captureAt": "2026-12-31T23:10:00Z",
       "tileRow": 8,
       "tileCol": 28
     },
     {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T18:00:00Z/2km/5/8/29.png",
-      "sha256": "f1bfe6a88fa70f5b70470c55c859abad4c42d39cbf969f0176f5b4254271d634",
-      "bytes": 60028,
-      "retrievedAt": "2026-12-31T18:40:55.037936+00:00",
-      "captureAt": "2026-12-31T18:00:00Z",
-      "tileRow": 8,
-      "tileCol": 29
-    },
-    {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T18:00:00Z/2km/5/9/28.png",
-      "sha256": "f4ac2e2a328d42974a851a1304e89c7c69fbdda92bb86192294368492362bfca",
-      "bytes": 119612,
-      "retrievedAt": "2026-12-31T18:40:55.195626+00:00",
-      "captureAt": "2026-12-31T18:00:00Z",
-      "tileRow": 9,
-      "tileCol": 28
-    },
-    {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T18:00:00Z/2km/5/9/29.png",
-      "sha256": "a3d2971d5d3f054f599446213923f90444128a80d935be01a80176e0f8f03e75",
-      "bytes": 144470,
-      "retrievedAt": "2026-12-31T18:40:55.303670+00:00",
-      "captureAt": "2026-12-31T18:00:00Z",
-      "tileRow": 9,
-      "tileCol": 29
-    },
-    {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T17:50:00Z/2km/5/8/28.png",
-      "sha256": "5d3a37fd588934c8c89f2f287cce696fe529e64951213d6c265484fed8f083f7",
-      "bytes": 84847,
-      "retrievedAt": "2026-12-31T18:40:55.464415+00:00",
-      "captureAt": "2026-12-31T17:50:00Z",
-      "tileRow": 8,
-      "tileCol": 28
-    },
-    {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T17:50:00Z/2km/5/8/29.png",
-      "sha256": "c548f4bc77266eb6b7f0b35b78bddfb6ccd9629def926aba615405195c340719",
-      "bytes": 60029,
-      "retrievedAt": "2026-12-31T18:40:55.621453+00:00",
-      "captureAt": "2026-12-31T17:50:00Z",
+      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T23:10:00Z/2km/5/8/29.png",
+      "sha256": "25c3fb64294ea65d3953857a6281e1662bd629c8c0b65bd115017c2b38419938",
+      "bytes": 65429,
+      "retrievedAt": "2027-01-01T00:24:29.170702+00:00",
+      "captureAt": "2026-12-31T23:10:00Z",
       "tileRow": 8,
       "tileCol": 29
     },
     {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T17:50:00Z/2km/5/9/28.png",
-      "sha256": "4a32a42016a57c3352fd266c8f2bed00bcb2776e705263a04ed63676a0d8cfce",
-      "bytes": 118818,
-      "retrievedAt": "2026-12-31T18:40:55.725083+00:00",
-      "captureAt": "2026-12-31T17:50:00Z",
+      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T23:10:00Z/2km/5/9/28.png",
+      "sha256": "2f132168e8ba16b1f1b2e561e4bf4ab8229c078a332435c8d379a4aed0a2827c",
+      "bytes": 120432,
+      "retrievedAt": "2027-01-01T00:24:29.330600+00:00",
+      "captureAt": "2026-12-31T23:10:00Z",
       "tileRow": 9,
       "tileCol": 28
     },
     {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T17:40:00Z/2km/5/8/28.png",
-      "sha256": "b58d3d5fc7423c1e12187aad6c1987b5d1759d1bd4d73a4425663a0c57f4772d",
-      "bytes": 84576,
-      "retrievedAt": "2026-12-31T18:40:55.978504+00:00",
-      "captureAt": "2026-12-31T17:40:00Z",
-      "tileRow": 8,
-      "tileCol": 28
-    },
-    {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T17:40:00Z/2km/5/8/29.png",
-      "sha256": "77719d3c2b1e9e0a63c07ad2ff49ab6574f8095c77ad49bc54ce41da18869ae6",
-      "bytes": 60047,
-      "retrievedAt": "2026-12-31T18:40:56.082541+00:00",
-      "captureAt": "2026-12-31T17:40:00Z",
-      "tileRow": 8,
-      "tileCol": 29
-    },
-    {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T17:40:00Z/2km/5/9/28.png",
-      "sha256": "ed54e30482d58aeb549fb2c5602eec808b723d4c94042d2384604234e0add818",
-      "bytes": 118585,
-      "retrievedAt": "2026-12-31T18:40:56.216836+00:00",
-      "captureAt": "2026-12-31T17:40:00Z",
-      "tileRow": 9,
-      "tileCol": 28
-    },
-    {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T17:40:00Z/2km/5/9/29.png",
-      "sha256": "f925078821d0e015b0977e34afdd12111f9aa2030e9343c2e836a4df0dd0077b",
-      "bytes": 144378,
-      "retrievedAt": "2026-12-31T18:40:56.393453+00:00",
-      "captureAt": "2026-12-31T17:40:00Z",
+      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T23:10:00Z/2km/5/9/29.png",
+      "sha256": "2daf95cf844c75a6de903f3ebe70f00651d3bff8edc5ca0ab050c117c7ca461d",
+      "bytes": 132093,
+      "retrievedAt": "2027-01-01T00:24:29.437041+00:00",
+      "captureAt": "2026-12-31T23:10:00Z",
       "tileRow": 9,
       "tileCol": 29
     },
     {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T17:30:00Z/2km/5/8/28.png",
-      "sha256": "7d13c47a2324041065379bbef61fcf3a954db02795a63d25ad4035f6ff50c208",
-      "bytes": 84355,
-      "retrievedAt": "2026-12-31T18:40:56.526489+00:00",
-      "captureAt": "2026-12-31T17:30:00Z",
+      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T23:00:00Z/2km/5/8/28.png",
+      "sha256": "eee59ab954c010993827436542bbc52645fa544a76ae09e4e0ca17b5be1c971b",
+      "bytes": 78326,
+      "retrievedAt": "2027-01-01T00:24:29.546166+00:00",
+      "captureAt": "2026-12-31T23:00:00Z",
       "tileRow": 8,
       "tileCol": 28
     },
     {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T17:30:00Z/2km/5/8/29.png",
-      "sha256": "42b03b2a97f413ccc6b508930d35d05a35ccc12bec41c778e0ce0eebd409e716",
-      "bytes": 59732,
-      "retrievedAt": "2026-12-31T18:40:56.639070+00:00",
-      "captureAt": "2026-12-31T17:30:00Z",
+      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T23:00:00Z/2km/5/8/29.png",
+      "sha256": "533859a491bfa4524e95abdcf1eefbca8d338571d187be4533334cd8b9dca156",
+      "bytes": 65271,
+      "retrievedAt": "2027-01-01T00:24:29.723988+00:00",
+      "captureAt": "2026-12-31T23:00:00Z",
       "tileRow": 8,
       "tileCol": 29
     },
     {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T17:30:00Z/2km/5/9/28.png",
-      "sha256": "5dfb97e4802699cfdc984947fb6a542db68bb256169fa0b5488744b6c4edd0a7",
-      "bytes": 118062,
-      "retrievedAt": "2026-12-31T18:40:56.760493+00:00",
-      "captureAt": "2026-12-31T17:30:00Z",
+      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T23:00:00Z/2km/5/9/28.png",
+      "sha256": "af73bd84e44dd88024441d164bba6859ae94891569952056426f116e43bf0060",
+      "bytes": 119964,
+      "retrievedAt": "2027-01-01T00:24:29.880668+00:00",
+      "captureAt": "2026-12-31T23:00:00Z",
       "tileRow": 9,
       "tileCol": 28
     },
     {
-      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T17:30:00Z/2km/5/9/29.png",
-      "sha256": "d4ceaaa601ea37418e6840dd555c1525d8da0d6b46e9c22caa497965d9ed6148",
-      "bytes": 144298,
-      "retrievedAt": "2026-12-31T18:40:56.903885+00:00",
-      "captureAt": "2026-12-31T17:30:00Z",
+      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T23:00:00Z/2km/5/9/29.png",
+      "sha256": "bc5b4f29f2f40093239e2d2ee127bd4cc11d3f5ff833a592a80c63032e0979fb",
+      "bytes": 131958,
+      "retrievedAt": "2027-01-01T00:24:29.989793+00:00",
+      "captureAt": "2026-12-31T23:00:00Z",
+      "tileRow": 9,
+      "tileCol": 29
+    },
+    {
+      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T22:50:00Z/2km/5/8/28.png",
+      "sha256": "5b98e0dc9d1e82c196933d4dd2d688f9dd67d291530b22b7304cb8ba11bf074b",
+      "bytes": 77887,
+      "retrievedAt": "2027-01-01T00:24:30.080772+00:00",
+      "captureAt": "2026-12-31T22:50:00Z",
+      "tileRow": 8,
+      "tileCol": 28
+    },
+    {
+      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T22:50:00Z/2km/5/8/29.png",
+      "sha256": "b3d0d54b521ce6867e38a5d0af7bc492117a110b7b41b20969c1ca6798c73dcb",
+      "bytes": 64247,
+      "retrievedAt": "2027-01-01T00:24:30.203238+00:00",
+      "captureAt": "2026-12-31T22:50:00Z",
+      "tileRow": 8,
+      "tileCol": 29
+    },
+    {
+      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T22:50:00Z/2km/5/9/28.png",
+      "sha256": "668453705cd42731da01c577115cb0a793e66093ca1421f0b81e8a26f2e3e259",
+      "bytes": 119963,
+      "retrievedAt": "2027-01-01T00:24:30.329643+00:00",
+      "captureAt": "2026-12-31T22:50:00Z",
+      "tileRow": 9,
+      "tileCol": 28
+    },
+    {
+      "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-31T22:50:00Z/2km/5/9/29.png",
+      "sha256": "439d78b1528ed8af72e87dcce13f2a34e231b106497eb909ed04138ff4459fa4",
+      "bytes": 132301,
+      "retrievedAt": "2027-01-01T00:24:30.448857+00:00",
+      "captureAt": "2026-12-31T22:50:00Z",
       "tileRow": 9,
       "tileCol": 29
     }
